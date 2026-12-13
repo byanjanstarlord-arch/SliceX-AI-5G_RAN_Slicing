@@ -1,0 +1,1445 @@
+{
+  "benchmark_id": "city-bench-s3-096153dc",
+  "suite": "city_twin",
+  "data_origin": "simulated_multi_seed",
+  "num_seeds": 3,
+  "runtime_s": 135.55,
+  "scenarios": {
+    "cyclone_day": {
+      "scenario_name": "Cyclone Day \u2014 Multi-Zone Disaster",
+      "seeds": 3,
+      "variants": {
+        "static": {
+          "emergency_continuity_pct": {
+            "mean": 55.56,
+            "std": 0.0,
+            "ci95_low": 55.56,
+            "ci95_high": 55.56
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 14.18,
+            "std": 0.0,
+            "ci95_low": 14.18,
+            "ci95_high": 14.18
+          },
+          "embb_demand_served_pct": {
+            "mean": 65.75,
+            "std": 1.3307,
+            "ci95_low": 62.4444,
+            "ci95_high": 69.0556
+          },
+          "mmtc_delivered_pct": {
+            "mean": 25.0867,
+            "std": 0.4309,
+            "ci95_low": 24.0164,
+            "ci95_high": 26.157
+          },
+          "jain_fairness_index": {
+            "mean": 0.8623,
+            "std": 0.0064,
+            "ci95_low": 0.8464,
+            "ci95_high": 0.8783
+          }
+        },
+        "dynamic": {
+          "emergency_continuity_pct": {
+            "mean": 71.2933,
+            "std": 3.2101,
+            "ci95_low": 63.3191,
+            "ci95_high": 79.2676
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 13.8017,
+            "std": 0.2906,
+            "ci95_low": 13.0798,
+            "ci95_high": 14.5235
+          },
+          "embb_demand_served_pct": {
+            "mean": 70.91,
+            "std": 1.722,
+            "ci95_low": 66.6323,
+            "ci95_high": 75.1877
+          },
+          "mmtc_delivered_pct": {
+            "mean": 44.2633,
+            "std": 1.5705,
+            "ci95_low": 40.362,
+            "ci95_high": 48.1646
+          },
+          "jain_fairness_index": {
+            "mean": 0.9117,
+            "std": 0.0049,
+            "ci95_low": 0.8995,
+            "ci95_high": 0.9238
+          }
+        },
+        "slicex_ai": {
+          "emergency_continuity_pct": {
+            "mean": 96.76,
+            "std": 3.2043,
+            "ci95_low": 88.8001,
+            "ci95_high": 104.7199
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 3.6847,
+            "std": 0.0711,
+            "ci95_low": 3.508,
+            "ci95_high": 3.8613
+          },
+          "embb_demand_served_pct": {
+            "mean": 71.2,
+            "std": 1.476,
+            "ci95_low": 67.5333,
+            "ci95_high": 74.8667
+          },
+          "mmtc_delivered_pct": {
+            "mean": 44.03,
+            "std": 1.601,
+            "ci95_low": 40.0528,
+            "ci95_high": 48.0072
+          },
+          "jain_fairness_index": {
+            "mean": 0.9083,
+            "std": 0.0054,
+            "ci95_low": 0.895,
+            "ci95_high": 0.9216
+          }
+        },
+        "slicex_no_steering": {
+          "emergency_continuity_pct": {
+            "mean": 96.76,
+            "std": 3.2043,
+            "ci95_low": 88.8001,
+            "ci95_high": 104.7199
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 3.6847,
+            "std": 0.0711,
+            "ci95_low": 3.508,
+            "ci95_high": 3.8613
+          },
+          "embb_demand_served_pct": {
+            "mean": 70.5267,
+            "std": 1.767,
+            "ci95_low": 66.1372,
+            "ci95_high": 74.9161
+          },
+          "mmtc_delivered_pct": {
+            "mean": 44.03,
+            "std": 1.601,
+            "ci95_low": 40.0528,
+            "ci95_high": 48.0072
+          },
+          "jain_fairness_index": {
+            "mean": 0.9073,
+            "std": 0.0052,
+            "ci95_low": 0.8944,
+            "ci95_high": 0.9202
+          }
+        },
+        "slicex_rule_forecast": {
+          "emergency_continuity_pct": {
+            "mean": 96.2967,
+            "std": 2.8879,
+            "ci95_low": 89.1227,
+            "ci95_high": 103.4706
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 3.675,
+            "std": 0.0588,
+            "ci95_low": 3.5289,
+            "ci95_high": 3.8211
+          },
+          "embb_demand_served_pct": {
+            "mean": 71.2633,
+            "std": 1.5308,
+            "ci95_low": 67.4607,
+            "ci95_high": 75.066
+          },
+          "mmtc_delivered_pct": {
+            "mean": 44.0233,
+            "std": 1.5968,
+            "ci95_low": 40.0568,
+            "ci95_high": 47.9899
+          },
+          "jain_fairness_index": {
+            "mean": 0.9085,
+            "std": 0.0053,
+            "ci95_low": 0.8954,
+            "ci95_high": 0.9215
+          }
+        }
+      },
+      "paired_slicex_vs_dynamic": {
+        "n": 3,
+        "direction": "higher_is_better",
+        "baseline_mean": 71.2933,
+        "baseline_ci95": [
+          63.3191,
+          79.2676
+        ],
+        "candidate_mean": 96.76,
+        "candidate_ci95": [
+          88.8001,
+          104.7199
+        ],
+        "absolute_delta": 25.4667,
+        "wilcoxon_statistic": 6.0,
+        "wilcoxon_p_value": 0.125,
+        "paired_t_statistic": 6.8767,
+        "paired_t_p_value": 0.010249,
+        "cohens_d": 3.9703,
+        "significant_p_lt_0_01": false
+      }
+    },
+    "ambulance_burst": {
+      "scenario_name": "Ambulance Burst (SUM Hospital)",
+      "seeds": 3,
+      "variants": {
+        "static": {
+          "emergency_continuity_pct": {
+            "mean": 39.06,
+            "std": 0.0,
+            "ci95_low": 39.06,
+            "ci95_high": 39.06
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 14.18,
+            "std": 0.0,
+            "ci95_low": 14.18,
+            "ci95_high": 14.18
+          },
+          "embb_demand_served_pct": {
+            "mean": 88.2167,
+            "std": 0.722,
+            "ci95_low": 86.4232,
+            "ci95_high": 90.0101
+          },
+          "mmtc_delivered_pct": {
+            "mean": 62.7533,
+            "std": 1.4591,
+            "ci95_low": 59.1288,
+            "ci95_high": 66.3779
+          },
+          "jain_fairness_index": {
+            "mean": 0.9786,
+            "std": 0.0047,
+            "ci95_low": 0.9669,
+            "ci95_high": 0.9904
+          }
+        },
+        "dynamic": {
+          "emergency_continuity_pct": {
+            "mean": 65.6267,
+            "std": 2.7078,
+            "ci95_low": 58.9002,
+            "ci95_high": 72.3531
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 13.986,
+            "std": 0.0182,
+            "ci95_low": 13.9408,
+            "ci95_high": 14.0312
+          },
+          "embb_demand_served_pct": {
+            "mean": 96.5033,
+            "std": 0.616,
+            "ci95_low": 94.9732,
+            "ci95_high": 98.0335
+          },
+          "mmtc_delivered_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "ci95_low": 100.0,
+            "ci95_high": 100.0
+          },
+          "jain_fairness_index": {
+            "mean": 0.9998,
+            "std": 0.0001,
+            "ci95_low": 0.9996,
+            "ci95_high": 0.9999
+          }
+        },
+        "slicex_ai": {
+          "emergency_continuity_pct": {
+            "mean": 95.3133,
+            "std": 1.565,
+            "ci95_low": 91.4257,
+            "ci95_high": 99.201
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 3.7703,
+            "std": 0.0881,
+            "ci95_low": 3.5514,
+            "ci95_high": 3.9893
+          },
+          "embb_demand_served_pct": {
+            "mean": 95.3933,
+            "std": 0.7332,
+            "ci95_low": 93.5719,
+            "ci95_high": 97.2148
+          },
+          "mmtc_delivered_pct": {
+            "mean": 99.72,
+            "std": 0.1664,
+            "ci95_low": 99.3066,
+            "ci95_high": 100.1334
+          },
+          "jain_fairness_index": {
+            "mean": 0.9995,
+            "std": 0.0002,
+            "ci95_low": 0.9991,
+            "ci95_high": 0.9999
+          }
+        },
+        "slicex_no_steering": {
+          "emergency_continuity_pct": {
+            "mean": 95.3133,
+            "std": 1.565,
+            "ci95_low": 91.4257,
+            "ci95_high": 99.201
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 3.7703,
+            "std": 0.0881,
+            "ci95_low": 3.5514,
+            "ci95_high": 3.9893
+          },
+          "embb_demand_served_pct": {
+            "mean": 95.8933,
+            "std": 0.6731,
+            "ci95_low": 94.2213,
+            "ci95_high": 97.5654
+          },
+          "mmtc_delivered_pct": {
+            "mean": 99.72,
+            "std": 0.1664,
+            "ci95_low": 99.3066,
+            "ci95_high": 100.1334
+          },
+          "jain_fairness_index": {
+            "mean": 0.9997,
+            "std": 0.0001,
+            "ci95_low": 0.9994,
+            "ci95_high": 1.0
+          }
+        },
+        "slicex_rule_forecast": {
+          "emergency_continuity_pct": {
+            "mean": 93.7467,
+            "std": 2.7078,
+            "ci95_low": 87.0202,
+            "ci95_high": 100.4731
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 3.7717,
+            "std": 0.0889,
+            "ci95_low": 3.5509,
+            "ci95_high": 3.9924
+          },
+          "embb_demand_served_pct": {
+            "mean": 95.35,
+            "std": 0.8171,
+            "ci95_low": 93.3203,
+            "ci95_high": 97.3797
+          },
+          "mmtc_delivered_pct": {
+            "mean": 99.72,
+            "std": 0.148,
+            "ci95_low": 99.3524,
+            "ci95_high": 100.0876
+          },
+          "jain_fairness_index": {
+            "mean": 0.9995,
+            "std": 0.0002,
+            "ci95_low": 0.9992,
+            "ci95_high": 0.9999
+          }
+        }
+      },
+      "paired_slicex_vs_dynamic": {
+        "n": 3,
+        "direction": "higher_is_better",
+        "baseline_mean": 65.6267,
+        "baseline_ci95": [
+          58.9002,
+          72.3531
+        ],
+        "candidate_mean": 95.3133,
+        "candidate_ci95": [
+          91.4257,
+          99.201
+        ],
+        "absolute_delta": 29.6867,
+        "wilcoxon_statistic": 6.0,
+        "wilcoxon_p_value": 0.125,
+        "paired_t_statistic": 16.454,
+        "paired_t_p_value": 0.001837,
+        "cohens_d": 9.4997,
+        "significant_p_lt_0_01": false
+      }
+    },
+    "streaming_congestion": {
+      "scenario_name": "4K Streaming Congestion",
+      "seeds": 3,
+      "variants": {
+        "static": {
+          "emergency_continuity_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "ci95_low": 100.0,
+            "ci95_high": 100.0
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 2.578,
+            "std": 0.0291,
+            "ci95_low": 2.5057,
+            "ci95_high": 2.6503
+          },
+          "embb_demand_served_pct": {
+            "mean": 75.0,
+            "std": 0.7209,
+            "ci95_low": 73.2092,
+            "ci95_high": 76.7908
+          },
+          "mmtc_delivered_pct": {
+            "mean": 64.16,
+            "std": 1.4702,
+            "ci95_low": 60.5077,
+            "ci95_high": 67.8123
+          },
+          "jain_fairness_index": {
+            "mean": 0.9657,
+            "std": 0.0025,
+            "ci95_low": 0.9596,
+            "ci95_high": 0.9718
+          }
+        },
+        "dynamic": {
+          "emergency_continuity_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "ci95_low": 100.0,
+            "ci95_high": 100.0
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 2.9223,
+            "std": 0.0363,
+            "ci95_low": 2.8322,
+            "ci95_high": 3.0125
+          },
+          "embb_demand_served_pct": {
+            "mean": 83.3567,
+            "std": 0.6309,
+            "ci95_low": 81.7894,
+            "ci95_high": 84.9239
+          },
+          "mmtc_delivered_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "ci95_low": 100.0,
+            "ci95_high": 100.0
+          },
+          "jain_fairness_index": {
+            "mean": 0.9932,
+            "std": 0.0006,
+            "ci95_low": 0.9918,
+            "ci95_high": 0.9945
+          }
+        },
+        "slicex_ai": {
+          "emergency_continuity_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "ci95_low": 100.0,
+            "ci95_high": 100.0
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 2.9223,
+            "std": 0.0363,
+            "ci95_low": 2.8322,
+            "ci95_high": 3.0125
+          },
+          "embb_demand_served_pct": {
+            "mean": 84.2,
+            "std": 0.7308,
+            "ci95_low": 82.3845,
+            "ci95_high": 86.0155
+          },
+          "mmtc_delivered_pct": {
+            "mean": 99.7833,
+            "std": 0.1365,
+            "ci95_low": 99.4442,
+            "ci95_high": 100.1224
+          },
+          "jain_fairness_index": {
+            "mean": 0.9938,
+            "std": 0.0006,
+            "ci95_low": 0.9924,
+            "ci95_high": 0.9952
+          }
+        },
+        "slicex_no_steering": {
+          "emergency_continuity_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "ci95_low": 100.0,
+            "ci95_high": 100.0
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 2.9223,
+            "std": 0.0363,
+            "ci95_low": 2.8322,
+            "ci95_high": 3.0125
+          },
+          "embb_demand_served_pct": {
+            "mean": 82.9533,
+            "std": 0.6691,
+            "ci95_low": 81.2913,
+            "ci95_high": 84.6154
+          },
+          "mmtc_delivered_pct": {
+            "mean": 99.7833,
+            "std": 0.1365,
+            "ci95_low": 99.4442,
+            "ci95_high": 100.1224
+          },
+          "jain_fairness_index": {
+            "mean": 0.9929,
+            "std": 0.0006,
+            "ci95_low": 0.9913,
+            "ci95_high": 0.9945
+          }
+        },
+        "slicex_rule_forecast": {
+          "emergency_continuity_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "ci95_low": 100.0,
+            "ci95_high": 100.0
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 2.9223,
+            "std": 0.0363,
+            "ci95_low": 2.8322,
+            "ci95_high": 3.0125
+          },
+          "embb_demand_served_pct": {
+            "mean": 84.1133,
+            "std": 0.755,
+            "ci95_low": 82.2378,
+            "ci95_high": 85.9889
+          },
+          "mmtc_delivered_pct": {
+            "mean": 99.78,
+            "std": 0.1229,
+            "ci95_low": 99.4747,
+            "ci95_high": 100.0853
+          },
+          "jain_fairness_index": {
+            "mean": 0.9937,
+            "std": 0.0006,
+            "ci95_low": 0.9923,
+            "ci95_high": 0.9952
+          }
+        }
+      },
+      "paired_slicex_vs_dynamic": {
+        "n": 3,
+        "direction": "higher_is_better",
+        "baseline_mean": 100.0,
+        "baseline_ci95": [
+          100.0,
+          100.0
+        ],
+        "candidate_mean": 100.0,
+        "candidate_ci95": [
+          100.0,
+          100.0
+        ],
+        "absolute_delta": 0.0,
+        "wilcoxon_statistic": 0.0,
+        "wilcoxon_p_value": 1.0,
+        "paired_t_statistic": 0.0,
+        "paired_t_p_value": 1.0,
+        "cohens_d": 0.0,
+        "significant_p_lt_0_01": false
+      }
+    },
+    "iot_burst": {
+      "scenario_name": "IoT Telemetry Storm",
+      "seeds": 3,
+      "variants": {
+        "static": {
+          "emergency_continuity_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "ci95_low": 100.0,
+            "ci95_high": 100.0
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 2.5953,
+            "std": 0.0293,
+            "ci95_low": 2.5226,
+            "ci95_high": 2.6681
+          },
+          "embb_demand_served_pct": {
+            "mean": 88.7,
+            "std": 0.6758,
+            "ci95_low": 87.0212,
+            "ci95_high": 90.3788
+          },
+          "mmtc_delivered_pct": {
+            "mean": 54.5467,
+            "std": 1.1225,
+            "ci95_low": 51.7582,
+            "ci95_high": 57.3351
+          },
+          "jain_fairness_index": {
+            "mean": 0.9462,
+            "std": 0.0032,
+            "ci95_low": 0.9383,
+            "ci95_high": 0.9541
+          }
+        },
+        "dynamic": {
+          "emergency_continuity_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "ci95_low": 100.0,
+            "ci95_high": 100.0
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 2.9443,
+            "std": 0.0372,
+            "ci95_low": 2.8518,
+            "ci95_high": 3.0368
+          },
+          "embb_demand_served_pct": {
+            "mean": 96.8233,
+            "std": 0.5254,
+            "ci95_low": 95.5182,
+            "ci95_high": 98.1285
+          },
+          "mmtc_delivered_pct": {
+            "mean": 99.9833,
+            "std": 0.0208,
+            "ci95_low": 99.9316,
+            "ci95_high": 100.035
+          },
+          "jain_fairness_index": {
+            "mean": 0.9998,
+            "std": 0.0001,
+            "ci95_low": 0.9995,
+            "ci95_high": 1.0001
+          }
+        },
+        "slicex_ai": {
+          "emergency_continuity_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "ci95_low": 100.0,
+            "ci95_high": 100.0
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 2.9443,
+            "std": 0.0372,
+            "ci95_low": 2.8518,
+            "ci95_high": 3.0368
+          },
+          "embb_demand_served_pct": {
+            "mean": 95.74,
+            "std": 0.6332,
+            "ci95_low": 94.1671,
+            "ci95_high": 97.3129
+          },
+          "mmtc_delivered_pct": {
+            "mean": 99.7167,
+            "std": 0.1716,
+            "ci95_low": 99.2905,
+            "ci95_high": 100.1428
+          },
+          "jain_fairness_index": {
+            "mean": 0.9996,
+            "std": 0.0001,
+            "ci95_low": 0.9993,
+            "ci95_high": 0.9999
+          }
+        },
+        "slicex_no_steering": {
+          "emergency_continuity_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "ci95_low": 100.0,
+            "ci95_high": 100.0
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 2.9443,
+            "std": 0.0372,
+            "ci95_low": 2.8518,
+            "ci95_high": 3.0368
+          },
+          "embb_demand_served_pct": {
+            "mean": 96.1967,
+            "std": 0.5831,
+            "ci95_low": 94.7481,
+            "ci95_high": 97.6452
+          },
+          "mmtc_delivered_pct": {
+            "mean": 99.7167,
+            "std": 0.1716,
+            "ci95_low": 99.2905,
+            "ci95_high": 100.1428
+          },
+          "jain_fairness_index": {
+            "mean": 0.9997,
+            "std": 0.0001,
+            "ci95_low": 0.9994,
+            "ci95_high": 1.0
+          }
+        },
+        "slicex_rule_forecast": {
+          "emergency_continuity_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "ci95_low": 100.0,
+            "ci95_high": 100.0
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 2.9443,
+            "std": 0.0372,
+            "ci95_low": 2.8518,
+            "ci95_high": 3.0368
+          },
+          "embb_demand_served_pct": {
+            "mean": 95.72,
+            "std": 0.7548,
+            "ci95_low": 93.845,
+            "ci95_high": 97.595
+          },
+          "mmtc_delivered_pct": {
+            "mean": 99.7,
+            "std": 0.1752,
+            "ci95_low": 99.2647,
+            "ci95_high": 100.1353
+          },
+          "jain_fairness_index": {
+            "mean": 0.9996,
+            "std": 0.0001,
+            "ci95_low": 0.9993,
+            "ci95_high": 0.9999
+          }
+        }
+      },
+      "paired_slicex_vs_dynamic": {
+        "n": 3,
+        "direction": "higher_is_better",
+        "baseline_mean": 100.0,
+        "baseline_ci95": [
+          100.0,
+          100.0
+        ],
+        "candidate_mean": 100.0,
+        "candidate_ci95": [
+          100.0,
+          100.0
+        ],
+        "absolute_delta": 0.0,
+        "wilcoxon_statistic": 0.0,
+        "wilcoxon_p_value": 1.0,
+        "paired_t_statistic": 0.0,
+        "paired_t_p_value": 1.0,
+        "cohens_d": 0.0,
+        "significant_p_lt_0_01": false
+      }
+    },
+    "population_surge": {
+      "scenario_name": "Festival / Population Surge",
+      "seeds": 3,
+      "variants": {
+        "static": {
+          "emergency_continuity_pct": {
+            "mean": 68.75,
+            "std": 19.0045,
+            "ci95_low": 21.5401,
+            "ci95_high": 115.9599
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 10.773,
+            "std": 5.9011,
+            "ci95_low": -3.8861,
+            "ci95_high": 25.4321
+          },
+          "embb_demand_served_pct": {
+            "mean": 72.3367,
+            "std": 0.2325,
+            "ci95_low": 71.7592,
+            "ci95_high": 72.9141
+          },
+          "mmtc_delivered_pct": {
+            "mean": 62.1633,
+            "std": 1.4187,
+            "ci95_low": 58.6392,
+            "ci95_high": 65.6875
+          },
+          "jain_fairness_index": {
+            "mean": 0.9639,
+            "std": 0.0024,
+            "ci95_low": 0.958,
+            "ci95_high": 0.9698
+          }
+        },
+        "dynamic": {
+          "emergency_continuity_pct": {
+            "mean": 80.2067,
+            "std": 3.6142,
+            "ci95_low": 71.2285,
+            "ci95_high": 89.1849
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 8.2413,
+            "std": 0.1383,
+            "ci95_low": 7.8978,
+            "ci95_high": 8.5849
+          },
+          "embb_demand_served_pct": {
+            "mean": 79.4467,
+            "std": 0.2401,
+            "ci95_low": 78.8503,
+            "ci95_high": 80.043
+          },
+          "mmtc_delivered_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "ci95_low": 100.0,
+            "ci95_high": 100.0
+          },
+          "jain_fairness_index": {
+            "mean": 0.9898,
+            "std": 0.0001,
+            "ci95_low": 0.9895,
+            "ci95_high": 0.9901
+          }
+        },
+        "slicex_ai": {
+          "emergency_continuity_pct": {
+            "mean": 99.48,
+            "std": 0.9007,
+            "ci95_low": 97.2426,
+            "ci95_high": 101.7174
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 3.5327,
+            "std": 0.032,
+            "ci95_low": 3.4532,
+            "ci95_high": 3.6122
+          },
+          "embb_demand_served_pct": {
+            "mean": 81.3,
+            "std": 0.1905,
+            "ci95_low": 80.8267,
+            "ci95_high": 81.7733
+          },
+          "mmtc_delivered_pct": {
+            "mean": 99.7033,
+            "std": 0.1629,
+            "ci95_low": 99.2987,
+            "ci95_high": 100.108
+          },
+          "jain_fairness_index": {
+            "mean": 0.9913,
+            "std": 0.0001,
+            "ci95_low": 0.991,
+            "ci95_high": 0.9916
+          }
+        },
+        "slicex_no_steering": {
+          "emergency_continuity_pct": {
+            "mean": 99.48,
+            "std": 0.9007,
+            "ci95_low": 97.2426,
+            "ci95_high": 101.7174
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 3.5327,
+            "std": 0.032,
+            "ci95_low": 3.4532,
+            "ci95_high": 3.6122
+          },
+          "embb_demand_served_pct": {
+            "mean": 78.9967,
+            "std": 0.1856,
+            "ci95_low": 78.5357,
+            "ci95_high": 79.4576
+          },
+          "mmtc_delivered_pct": {
+            "mean": 99.7033,
+            "std": 0.1629,
+            "ci95_low": 99.2987,
+            "ci95_high": 100.108
+          },
+          "jain_fairness_index": {
+            "mean": 0.989,
+            "std": 0.0002,
+            "ci95_low": 0.9886,
+            "ci95_high": 0.9893
+          }
+        },
+        "slicex_rule_forecast": {
+          "emergency_continuity_pct": {
+            "mean": 99.48,
+            "std": 0.9007,
+            "ci95_low": 97.2426,
+            "ci95_high": 101.7174
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 3.506,
+            "std": 0.038,
+            "ci95_low": 3.4115,
+            "ci95_high": 3.6005
+          },
+          "embb_demand_served_pct": {
+            "mean": 81.22,
+            "std": 0.1646,
+            "ci95_low": 80.8111,
+            "ci95_high": 81.6289
+          },
+          "mmtc_delivered_pct": {
+            "mean": 99.7167,
+            "std": 0.125,
+            "ci95_low": 99.4061,
+            "ci95_high": 100.0273
+          },
+          "jain_fairness_index": {
+            "mean": 0.9912,
+            "std": 0.0001,
+            "ci95_low": 0.991,
+            "ci95_high": 0.9914
+          }
+        }
+      },
+      "paired_slicex_vs_dynamic": {
+        "n": 3,
+        "direction": "higher_is_better",
+        "baseline_mean": 80.2067,
+        "baseline_ci95": [
+          71.2285,
+          89.1849
+        ],
+        "candidate_mean": 99.48,
+        "candidate_ci95": [
+          97.2426,
+          101.7174
+        ],
+        "absolute_delta": 19.2733,
+        "wilcoxon_statistic": 6.0,
+        "wilcoxon_p_value": 0.125,
+        "paired_t_statistic": 10.2444,
+        "paired_t_p_value": 0.004697,
+        "cohens_d": 5.9146,
+        "significant_p_lt_0_01": false
+      }
+    },
+    "tower_failure": {
+      "scenario_name": "Complete gNB Tower Failure",
+      "seeds": 3,
+      "variants": {
+        "static": {
+          "emergency_continuity_pct": {
+            "mean": 46.88,
+            "std": 0.0,
+            "ci95_low": 46.88,
+            "ci95_high": 46.88
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 14.18,
+            "std": 0.0,
+            "ci95_low": 14.18,
+            "ci95_high": 14.18
+          },
+          "embb_demand_served_pct": {
+            "mean": 88.4633,
+            "std": 0.7162,
+            "ci95_low": 86.6842,
+            "ci95_high": 90.2425
+          },
+          "mmtc_delivered_pct": {
+            "mean": 62.0033,
+            "std": 1.4565,
+            "ci95_low": 58.3852,
+            "ci95_high": 65.6215
+          },
+          "jain_fairness_index": {
+            "mean": 0.979,
+            "std": 0.0016,
+            "ci95_low": 0.975,
+            "ci95_high": 0.9829
+          }
+        },
+        "dynamic": {
+          "emergency_continuity_pct": {
+            "mean": 76.0433,
+            "std": 3.9306,
+            "ci95_low": 66.2793,
+            "ci95_high": 85.8074
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 5.037,
+            "std": 1.6729,
+            "ci95_low": 0.8813,
+            "ci95_high": 9.1927
+          },
+          "embb_demand_served_pct": {
+            "mean": 96.6867,
+            "std": 0.6058,
+            "ci95_low": 95.1819,
+            "ci95_high": 98.1914
+          },
+          "mmtc_delivered_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "ci95_low": 100.0,
+            "ci95_high": 100.0
+          },
+          "jain_fairness_index": {
+            "mean": 0.9998,
+            "std": 0.0001,
+            "ci95_low": 0.9997,
+            "ci95_high": 1.0
+          }
+        },
+        "slicex_ai": {
+          "emergency_continuity_pct": {
+            "mean": 94.79,
+            "std": 0.9007,
+            "ci95_low": 92.5526,
+            "ci95_high": 97.0274
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 3.5657,
+            "std": 0.0319,
+            "ci95_low": 3.4864,
+            "ci95_high": 3.6449
+          },
+          "embb_demand_served_pct": {
+            "mean": 95.5833,
+            "std": 0.716,
+            "ci95_low": 93.8047,
+            "ci95_high": 97.3619
+          },
+          "mmtc_delivered_pct": {
+            "mean": 99.7133,
+            "std": 0.1629,
+            "ci95_low": 99.3087,
+            "ci95_high": 100.118
+          },
+          "jain_fairness_index": {
+            "mean": 0.9996,
+            "std": 0.0002,
+            "ci95_low": 0.9992,
+            "ci95_high": 1.0
+          }
+        },
+        "slicex_no_steering": {
+          "emergency_continuity_pct": {
+            "mean": 94.79,
+            "std": 0.9007,
+            "ci95_low": 92.5526,
+            "ci95_high": 97.0274
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 3.5657,
+            "std": 0.0319,
+            "ci95_low": 3.4864,
+            "ci95_high": 3.6449
+          },
+          "embb_demand_served_pct": {
+            "mean": 96.0567,
+            "std": 0.6439,
+            "ci95_low": 94.4571,
+            "ci95_high": 97.6563
+          },
+          "mmtc_delivered_pct": {
+            "mean": 99.7133,
+            "std": 0.1629,
+            "ci95_low": 99.3087,
+            "ci95_high": 100.118
+          },
+          "jain_fairness_index": {
+            "mean": 0.9997,
+            "std": 0.0001,
+            "ci95_low": 0.9995,
+            "ci95_high": 0.9999
+          }
+        },
+        "slicex_rule_forecast": {
+          "emergency_continuity_pct": {
+            "mean": 95.31,
+            "std": 0.0,
+            "ci95_low": 95.31,
+            "ci95_high": 95.31
+          },
+          "urllc_p95_delay_ms": {
+            "mean": 3.5563,
+            "std": 0.039,
+            "ci95_low": 3.4594,
+            "ci95_high": 3.6532
+          },
+          "embb_demand_served_pct": {
+            "mean": 95.5133,
+            "std": 0.8146,
+            "ci95_low": 93.4897,
+            "ci95_high": 97.537
+          },
+          "mmtc_delivered_pct": {
+            "mean": 99.7133,
+            "std": 0.1447,
+            "ci95_low": 99.3539,
+            "ci95_high": 100.0727
+          },
+          "jain_fairness_index": {
+            "mean": 0.9996,
+            "std": 0.0002,
+            "ci95_low": 0.999,
+            "ci95_high": 1.0001
+          }
+        }
+      },
+      "paired_slicex_vs_dynamic": {
+        "n": 3,
+        "direction": "higher_is_better",
+        "baseline_mean": 76.0433,
+        "baseline_ci95": [
+          66.2793,
+          85.8074
+        ],
+        "candidate_mean": 94.79,
+        "candidate_ci95": [
+          92.5526,
+          97.0274
+        ],
+        "absolute_delta": 18.7467,
+        "wilcoxon_statistic": 6.0,
+        "wilcoxon_p_value": 0.125,
+        "paired_t_statistic": 6.9307,
+        "paired_t_p_value": 0.010095,
+        "cohens_d": 4.0014,
+        "significant_p_lt_0_01": false
+      }
+    }
+  },
+  "cyclone_ablations": [
+    {
+      "variant_id": "full_slicex_ai",
+      "label": "Full SliceX AI",
+      "seeds": 3,
+      "emergency_continuity_pct": 96.76,
+      "urllc_p95_delay_ms": 3.68,
+      "embb_demand_served_pct": 71.2,
+      "mmtc_delivered_pct": 44.03
+    },
+    {
+      "variant_id": "no_embb_steering",
+      "label": "No eMBB steering",
+      "seeds": 3,
+      "emergency_continuity_pct": 96.76,
+      "urllc_p95_delay_ms": 3.68,
+      "embb_demand_served_pct": 70.53,
+      "mmtc_delivered_pct": 44.03
+    },
+    {
+      "variant_id": "rule_based_forecast",
+      "label": "Rule-based forecast (no ML)",
+      "seeds": 3,
+      "emergency_continuity_pct": 96.3,
+      "urllc_p95_delay_ms": 3.68,
+      "embb_demand_served_pct": 71.26,
+      "mmtc_delivered_pct": 44.02
+    }
+  ],
+  "source_reference": {
+    "data_origin": "source_reference_prd_section_30",
+    "source_citation": "SliceX AI Complete PRD v2.0 (Section 30) & Judge Prep Guide (commit f7821f4)",
+    "disclaimer": "Source-reported reference benchmarks from the supplied PDFs. Compare against newly measured outputs below; never treat reference tables as live measurements.",
+    "city_cyclone_day_10seeds": [
+      {
+        "allocator": "Static slicing",
+        "emergency_continuity_pct": 28.6,
+        "emergency_p95_delay_ms": 20.4,
+        "embb_demand_served_pct": 46.9,
+        "mmtc_delivered_pct": 19.1
+      },
+      {
+        "allocator": "Reactive Dynamic",
+        "emergency_continuity_pct": 66.7,
+        "emergency_p95_delay_ms": 10.6,
+        "embb_demand_served_pct": 50.5,
+        "mmtc_delivered_pct": 34.2
+      },
+      {
+        "allocator": "SliceX AI",
+        "emergency_continuity_pct": 98.9,
+        "emergency_p95_delay_ms": 1.9,
+        "embb_demand_served_pct": 57.2,
+        "mmtc_delivered_pct": 32.9
+      },
+      {
+        "allocator": "SliceX AI (rule-based forecast)",
+        "emergency_continuity_pct": 97.2,
+        "emergency_p95_delay_ms": 2.3,
+        "embb_demand_served_pct": 57.2,
+        "mmtc_delivered_pct": 32.9
+      }
+    ],
+    "city_stress_ambulances_5seeds": [
+      {
+        "ambulances": 5,
+        "static": 100.0,
+        "dynamic": 98.1,
+        "slicex_ai": 99.5
+      },
+      {
+        "ambulances": 10,
+        "static": 39.2,
+        "dynamic": 75.1,
+        "slicex_ai": 99.6
+      },
+      {
+        "ambulances": 15,
+        "static": 27.9,
+        "dynamic": 66.1,
+        "slicex_ai": 99.0
+      },
+      {
+        "ambulances": 20,
+        "static": 5.2,
+        "dynamic": 52.6,
+        "slicex_ai": 95.0
+      },
+      {
+        "ambulances": 25,
+        "static": 2.4,
+        "dynamic": 28.4,
+        "slicex_ai": 56.6
+      }
+    ],
+    "cell_x1_x10_aggregate_30seeds": {
+      "emergency_continuity_pct": {
+        "static": 45.34,
+        "dynamic": 59.74,
+        "slicex_ai": 79.67
+      },
+      "longest_outage_s": {
+        "static": 9.04,
+        "dynamic": 4.71,
+        "slicex_ai": 2.11
+      },
+      "urllc_p99_delay_ms": {
+        "static": 16.75,
+        "dynamic": 9.28,
+        "slicex_ai": 5.06
+      },
+      "urllc_packet_loss_pct": {
+        "static": 26.92,
+        "dynamic": 4.15,
+        "slicex_ai": 1.93
+      },
+      "embb_throughput_mbps": {
+        "static": 161.23,
+        "dynamic": 133.33,
+        "slicex_ai": 121.15
+      },
+      "overall_sla_compliance_pct": {
+        "static": 54.69,
+        "dynamic": 60.43,
+        "slicex_ai": 60.37
+      },
+      "jain_fairness_index": {
+        "static": 0.957,
+        "dynamic": 0.962,
+        "slicex_ai": 0.937
+      }
+    },
+    "cell_ablation_x2_x5_x6_30seeds": [
+      {
+        "variant": "Full SliceX AI",
+        "continuity_pct": 77.06,
+        "p95_urllc_delay_ms": 4.66
+      },
+      {
+        "variant": "Median-only forecast (no P99)",
+        "continuity_pct": 29.13,
+        "p95_urllc_delay_ms": 7.43
+      },
+      {
+        "variant": "No safety controller",
+        "continuity_pct": 44.32,
+        "p95_urllc_delay_ms": 8.14
+      },
+      {
+        "variant": "No forecast (last observed demand)",
+        "continuity_pct": 67.09,
+        "p95_urllc_delay_ms": 7.48
+      },
+      {
+        "variant": "No route pre-reservation",
+        "continuity_pct": 77.06,
+        "p95_urllc_delay_ms": 4.69
+      },
+      {
+        "variant": "Equal slice weights",
+        "continuity_pct": 77.06,
+        "p95_urllc_delay_ms": 4.66
+      }
+    ],
+    "cell_x1_x10_per_test_continuity": [
+      {
+        "test_id": "X1",
+        "name": "Normal operation",
+        "static": 99.44,
+        "dynamic": 95.89,
+        "slicex_ai": 99.44
+      },
+      {
+        "test_id": "X2",
+        "name": "Ambulance into congested cell",
+        "static": 0.0,
+        "dynamic": 60.98,
+        "slicex_ai": 72.84
+      },
+      {
+        "test_id": "X3",
+        "name": "Surge waves",
+        "static": 66.75,
+        "dynamic": 79.74,
+        "slicex_ai": 99.04
+      },
+      {
+        "test_id": "X4",
+        "name": "Single gNB failure",
+        "static": 82.84,
+        "dynamic": 77.25,
+        "slicex_ai": 100.0
+      },
+      {
+        "test_id": "X5",
+        "name": "Moving ambulance handover",
+        "static": 0.0,
+        "dynamic": 62.46,
+        "slicex_ai": 75.7
+      },
+      {
+        "test_id": "X6",
+        "name": "Combined crisis + failover",
+        "static": 5.44,
+        "dynamic": 12.98,
+        "slicex_ai": 82.63
+      },
+      {
+        "test_id": "X7",
+        "name": "Stadium 4K surge",
+        "static": 99.48,
+        "dynamic": 96.15,
+        "slicex_ai": 96.77
+      },
+      {
+        "test_id": "X8",
+        "name": "10,000-device IoT storm",
+        "static": 99.48,
+        "dynamic": 96.15,
+        "slicex_ai": 99.17
+      },
+      {
+        "test_id": "X9",
+        "name": "Cascade 2-gNB outage",
+        "static": 0.0,
+        "dynamic": 14.56,
+        "slicex_ai": 14.33
+      },
+      {
+        "test_id": "X10",
+        "name": "Noisy-neighbour interference",
+        "static": 0.0,
+        "dynamic": 1.27,
+        "slicex_ai": 56.76
+      }
+    ]
+  },
+  "provenance": {
+    "engine_version": "2.0.0",
+    "schema_version": "2.0.0",
+    "git_commit": "uncommitted",
+    "working_tree_clean": false,
+    "timestamp_utc": "2026-11-30T09:10:51.369710+00:00",
+    "python_version": "3.12.10",
+    "library_versions": {
+      "simpy": "4.1.1",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "pydantic": "2.14.4"
+    },
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "seed_count": 3,
+    "config_hash": "ee4261563a1def845c1729c966fc5275832fb5337a5213b385324375d1a02e27",
+    "warmup_ticks": 4,
+    "tick_duration_s": 60.0,
+    "physics_constants": {
+      "nominal_tower_capacity_mbps": 100.0,
+      "packet_size_bytes": 1500,
+      "cell_tick_duration_s": 0.5,
+      "subframes_per_tick": 25,
+      "subframe_duration_ms": 20.0,
+      "micro_slots_per_subframe": 4,
+      "burst_shape_peak_factor": 1.15,
+      "noisy_neighbour_usable_factor": 0.86,
+      "isolation_leak_threshold_mbps": 4.0,
+      "isolation_leak_rate_mbit_per_mbps": 0.012,
+      "isolation_leak_cap_mbit_per_tick": 0.85,
+      "ambulance_pre_reserve_mbps": 36.0,
+      "handover_break_with_prereserve_ms": 2.0,
+      "handover_break_without_prereserve_ms": 18.0,
+      "urllc_sla_max_delay_ms": 10.0,
+      "urllc_sla_max_loss_rate": 0.005,
+      "city_ar1_rho": 0.7,
+      "city_ar1_noise_std": 0.09,
+      "city_ar1_clip_low": 0.65,
+      "city_ar1_clip_high": 1.65,
+      "embb_steering_cost_factor": 1.25,
+      "embb_steering_start_tick": 3,
+      "embb_steering_max_fraction": 0.45
+    },
+    "lp_config": {
+      "w_urllc": 100.0,
+      "w_embb": 10.0,
+      "w_mmtc": 4.0,
+      "lambda_surplus": 0.5,
+      "lambda_churn": 0.25,
+      "urllc_p90_surge_threshold_mbps": 19.0,
+      "backlog_drain_factor": 1.15,
+      "dynamic_urllc_headroom": 1.05,
+      "dynamic_embb_weight": 1.8,
+      "dynamic_mmtc_weight": 1.0
+    },
+    "ablation_flags": {
+      "no_forecast": false,
+      "median_only_forecast": false,
+      "no_safety_controller": false,
+      "no_route_prereservation": false,
+      "equal_slice_weights": false,
+      "no_embb_steering": false,
+      "rule_based_forecast": false
+    },
+    "model_versions": {
+      "city_event_classifier": "v20261129_141318",
+      "city_quantile_forecaster": "v20261129_141318",
+      "cell_quantile_forecaster": "v20261129_141318"
+    }
+  }
+}

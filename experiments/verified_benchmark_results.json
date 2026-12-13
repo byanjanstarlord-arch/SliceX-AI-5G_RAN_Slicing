@@ -1,0 +1,2417 @@
+{
+  "benchmark_id": "x1-x10-s5-64ab9faf",
+  "suite": "cell_x1_x10",
+  "data_origin": "simulated_multi_seed",
+  "num_seeds": 5,
+  "num_gnbs": 10,
+  "runtime_s": 359.33,
+  "significant_tests_p_lt_0_01_vs_dynamic": 0,
+  "non_significant_or_adverse_tests": [
+    "X1",
+    "X2",
+    "X3",
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9",
+    "X10"
+  ],
+  "aggregate": {
+    "static": {
+      "emergency_continuity_pct": {
+        "mean": 37.7848,
+        "std": 41.3471,
+        "ci95_low": 26.0341,
+        "ci95_high": 49.5355
+      },
+      "longest_outage_s": {
+        "mean": 22.88,
+        "std": 18.3711,
+        "ci95_low": 17.659,
+        "ci95_high": 28.101
+      },
+      "urllc_p99_delay_ms": {
+        "mean": 11.5055,
+        "std": 4.2942,
+        "ci95_low": 10.2851,
+        "ci95_high": 12.7258
+      },
+      "urllc_packet_loss_pct": {
+        "mean": 14.9184,
+        "std": 10.9922,
+        "ci95_low": 11.7945,
+        "ci95_high": 18.0423
+      },
+      "embb_throughput_mbps": {
+        "mean": 265.4991,
+        "std": 37.2059,
+        "ci95_low": 254.9253,
+        "ci95_high": 276.0729
+      },
+      "overall_sla_compliance_pct": {
+        "mean": 88.7558,
+        "std": 6.0307,
+        "ci95_low": 87.0419,
+        "ci95_high": 90.4697
+      },
+      "jain_fairness_index": {
+        "mean": 0.9682,
+        "std": 0.0477,
+        "ci95_low": 0.9547,
+        "ci95_high": 0.9818
+      }
+    },
+    "dynamic": {
+      "emergency_continuity_pct": {
+        "mean": 64.308,
+        "std": 13.0127,
+        "ci95_low": 60.6098,
+        "ci95_high": 68.0062
+      },
+      "longest_outage_s": {
+        "mean": 1.42,
+        "std": 0.7239,
+        "ci95_low": 1.2143,
+        "ci95_high": 1.6257
+      },
+      "urllc_p99_delay_ms": {
+        "mean": 14.1997,
+        "std": 0.1037,
+        "ci95_low": 14.1703,
+        "ci95_high": 14.2292
+      },
+      "urllc_packet_loss_pct": {
+        "mean": 3.6049,
+        "std": 2.1997,
+        "ci95_low": 2.9797,
+        "ci95_high": 4.23
+      },
+      "embb_throughput_mbps": {
+        "mean": 262.8828,
+        "std": 37.6921,
+        "ci95_low": 252.1708,
+        "ci95_high": 273.5948
+      },
+      "overall_sla_compliance_pct": {
+        "mean": 91.3192,
+        "std": 3.3306,
+        "ci95_low": 90.3727,
+        "ci95_high": 92.2657
+      },
+      "jain_fairness_index": {
+        "mean": 0.995,
+        "std": 0.0086,
+        "ci95_low": 0.9926,
+        "ci95_high": 0.9975
+      }
+    },
+    "slicex_ai": {
+      "emergency_continuity_pct": {
+        "mean": 80.8788,
+        "std": 3.759,
+        "ci95_low": 79.8105,
+        "ci95_high": 81.9471
+      },
+      "longest_outage_s": {
+        "mean": 0.78,
+        "std": 0.3523,
+        "ci95_low": 0.6799,
+        "ci95_high": 0.8801
+      },
+      "urllc_p99_delay_ms": {
+        "mean": 14.1355,
+        "std": 0.1375,
+        "ci95_low": 14.0964,
+        "ci95_high": 14.1746
+      },
+      "urllc_packet_loss_pct": {
+        "mean": 1.4328,
+        "std": 1.1039,
+        "ci95_low": 1.1191,
+        "ci95_high": 1.7465
+      },
+      "embb_throughput_mbps": {
+        "mean": 258.8938,
+        "std": 36.3218,
+        "ci95_low": 248.5712,
+        "ci95_high": 269.2163
+      },
+      "overall_sla_compliance_pct": {
+        "mean": 79.314,
+        "std": 7.7569,
+        "ci95_low": 77.1095,
+        "ci95_high": 81.5185
+      },
+      "jain_fairness_index": {
+        "mean": 0.993,
+        "std": 0.0125,
+        "ci95_low": 0.9895,
+        "ci95_high": 0.9966
+      }
+    }
+  },
+  "aggregate_vs_dynamic": {
+    "n": 50,
+    "direction": "higher_is_better",
+    "baseline_mean": 64.308,
+    "baseline_ci95": [
+      60.6098,
+      68.0062
+    ],
+    "candidate_mean": 80.8788,
+    "candidate_ci95": [
+      79.8105,
+      81.9471
+    ],
+    "absolute_delta": 16.5708,
+    "wilcoxon_statistic": 903.0,
+    "wilcoxon_p_value": 0.0,
+    "paired_t_statistic": 9.8473,
+    "paired_t_p_value": 0.0,
+    "cohens_d": 1.3926,
+    "significant_p_lt_0_01": true
+  },
+  "per_test": [
+    {
+      "test_id": "X1",
+      "name": "X1 Normal Operation",
+      "what_it_tests": "Baseline behavior under ordinary load",
+      "seeds": 5,
+      "trace_hash_sample": "a6c5e4491d5cd73dbbfe6441389caef8c88fb244217937cda563bae4e9eb7b61",
+      "summary": {
+        "static": {
+          "emergency_continuity_pct": {
+            "mean": 98.096,
+            "std": 2.7396,
+            "ci95_low": 94.6944,
+            "ci95_high": 101.4976
+          },
+          "longest_outage_s": {
+            "mean": 0.2,
+            "std": 0.2739,
+            "ci95_low": -0.14,
+            "ci95_high": 0.54
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 5.506,
+            "std": 2.4479,
+            "ci95_low": 2.4665,
+            "ci95_high": 8.5455
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 0.0402,
+            "std": 0.0733,
+            "ci95_low": -0.0508,
+            "ci95_high": 0.1312
+          },
+          "embb_throughput_mbps": {
+            "mean": 232.5316,
+            "std": 12.3265,
+            "ci95_low": 217.2262,
+            "ci95_high": 247.837
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 99.808,
+            "std": 0.2763,
+            "ci95_low": 99.465,
+            "ci95_high": 100.151
+          },
+          "jain_fairness_index": {
+            "mean": 1.0,
+            "std": 0.0,
+            "ci95_low": 1.0,
+            "ci95_high": 1.0
+          }
+        },
+        "dynamic": {
+          "emergency_continuity_pct": {
+            "mean": 80.95,
+            "std": 5.1184,
+            "ci95_low": 74.5947,
+            "ci95_high": 87.3053
+          },
+          "longest_outage_s": {
+            "mean": 0.5,
+            "std": 0.0,
+            "ci95_low": 0.5,
+            "ci95_high": 0.5
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.3,
+            "std": 0.0,
+            "ci95_low": 14.3,
+            "ci95_high": 14.3
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 0.6078,
+            "std": 0.5787,
+            "ci95_low": -0.1107,
+            "ci95_high": 1.3263
+          },
+          "embb_throughput_mbps": {
+            "mean": 232.5316,
+            "std": 12.3265,
+            "ci95_low": 217.2262,
+            "ci95_high": 247.837
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 98.096,
+            "std": 0.5121,
+            "ci95_low": 97.4602,
+            "ci95_high": 98.7318
+          },
+          "jain_fairness_index": {
+            "mean": 1.0,
+            "std": 0.0,
+            "ci95_low": 1.0,
+            "ci95_high": 1.0
+          }
+        },
+        "slicex_ai": {
+          "emergency_continuity_pct": {
+            "mean": 81.664,
+            "std": 4.4207,
+            "ci95_low": 76.175,
+            "ci95_high": 87.153
+          },
+          "longest_outage_s": {
+            "mean": 0.5,
+            "std": 0.0,
+            "ci95_low": 0.5,
+            "ci95_high": 0.5
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.3,
+            "std": 0.0,
+            "ci95_low": 14.3,
+            "ci95_high": 14.3
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 0.542,
+            "std": 0.4973,
+            "ci95_low": -0.0755,
+            "ci95_high": 1.1595
+          },
+          "embb_throughput_mbps": {
+            "mean": 231.4248,
+            "std": 11.9851,
+            "ci95_low": 216.5434,
+            "ci95_high": 246.3062
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 88.642,
+            "std": 3.4099,
+            "ci95_low": 84.4081,
+            "ci95_high": 92.8759
+          },
+          "jain_fairness_index": {
+            "mean": 1.0,
+            "std": 0.0,
+            "ci95_low": 1.0,
+            "ci95_high": 1.0
+          }
+        }
+      },
+      "paired_vs_dynamic": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 80.95,
+        "baseline_ci95": [
+          74.5947,
+          87.3053
+        ],
+        "candidate_mean": 81.664,
+        "candidate_ci95": [
+          76.175,
+          87.153
+        ],
+        "absolute_delta": 0.714,
+        "wilcoxon_statistic": 3.0,
+        "wilcoxon_p_value": 0.25,
+        "paired_t_statistic": 1.5,
+        "paired_t_p_value": 0.104,
+        "cohens_d": 0.6708,
+        "significant_p_lt_0_01": false
+      },
+      "paired_vs_static": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 98.096,
+        "baseline_ci95": [
+          94.6944,
+          101.4976
+        ],
+        "candidate_mean": 81.664,
+        "candidate_ci95": [
+          76.175,
+          87.153
+        ],
+        "absolute_delta": -16.432,
+        "wilcoxon_statistic": 0.0,
+        "wilcoxon_p_value": 1.0,
+        "paired_t_statistic": -6.4806,
+        "paired_t_p_value": 0.998539,
+        "cohens_d": -2.8982,
+        "significant_p_lt_0_01": false
+      }
+    },
+    {
+      "test_id": "X2",
+      "name": "X2 Ambulance into Congested Cell",
+      "what_it_tests": "Emergency UE enters an already congested serving cell",
+      "seeds": 5,
+      "trace_hash_sample": "0f698939f4539b47c25b0b2c8095dc17d4a09b41347683543f0c99b74e79ef62",
+      "summary": {
+        "static": {
+          "emergency_continuity_pct": {
+            "mean": 8.568,
+            "std": 0.9956,
+            "ci95_low": 7.3318,
+            "ci95_high": 9.8042
+          },
+          "longest_outage_s": {
+            "mean": 38.1,
+            "std": 0.2236,
+            "ci95_low": 37.8224,
+            "ci95_high": 38.3776
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.18,
+            "std": 0.0,
+            "ci95_low": 14.18,
+            "ci95_high": 14.18
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 24.2562,
+            "std": 2.696,
+            "ci95_low": 20.9087,
+            "ci95_high": 27.6037
+          },
+          "embb_throughput_mbps": {
+            "mean": 240.5256,
+            "std": 16.3536,
+            "ci95_low": 220.2199,
+            "ci95_high": 260.8313
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 80.976,
+            "std": 0.4169,
+            "ci95_low": 80.4584,
+            "ci95_high": 81.4936
+          },
+          "jain_fairness_index": {
+            "mean": 0.9855,
+            "std": 0.0034,
+            "ci95_low": 0.9813,
+            "ci95_high": 0.9897
+          }
+        },
+        "dynamic": {
+          "emergency_continuity_pct": {
+            "mean": 59.282,
+            "std": 3.6094,
+            "ci95_low": 54.8003,
+            "ci95_high": 63.7637
+          },
+          "longest_outage_s": {
+            "mean": 1.7,
+            "std": 0.2739,
+            "ci95_low": 1.36,
+            "ci95_high": 2.04
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.0576,
+            "std": 0.0064,
+            "ci95_low": 14.0496,
+            "ci95_high": 14.0656
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 4.0368,
+            "std": 0.3476,
+            "ci95_low": 3.6052,
+            "ci95_high": 4.4684
+          },
+          "embb_throughput_mbps": {
+            "mean": 249.935,
+            "std": 15.7074,
+            "ci95_low": 230.4317,
+            "ci95_high": 269.4383
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 86.072,
+            "std": 1.1026,
+            "ci95_low": 84.703,
+            "ci95_high": 87.441
+          },
+          "jain_fairness_index": {
+            "mean": 0.9954,
+            "std": 0.0019,
+            "ci95_low": 0.993,
+            "ci95_high": 0.9977
+          }
+        },
+        "slicex_ai": {
+          "emergency_continuity_pct": {
+            "mean": 79.046,
+            "std": 4.1735,
+            "ci95_low": 73.8639,
+            "ci95_high": 84.2281
+          },
+          "longest_outage_s": {
+            "mean": 0.8,
+            "std": 0.2739,
+            "ci95_low": 0.46,
+            "ci95_high": 1.14
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 13.9914,
+            "std": 0.007,
+            "ci95_low": 13.9827,
+            "ci95_high": 14.0001
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 1.3024,
+            "std": 0.2866,
+            "ci95_low": 0.9465,
+            "ci95_high": 1.6583
+          },
+          "embb_throughput_mbps": {
+            "mean": 249.0208,
+            "std": 14.6991,
+            "ci95_low": 230.7694,
+            "ci95_high": 267.2722
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 83.12,
+            "std": 5.1478,
+            "ci95_low": 76.7282,
+            "ci95_high": 89.5118
+          },
+          "jain_fairness_index": {
+            "mean": 0.9946,
+            "std": 0.002,
+            "ci95_low": 0.9921,
+            "ci95_high": 0.9972
+          }
+        }
+      },
+      "paired_vs_dynamic": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 59.282,
+        "baseline_ci95": [
+          54.8003,
+          63.7637
+        ],
+        "candidate_mean": 79.046,
+        "candidate_ci95": [
+          73.8639,
+          84.2281
+        ],
+        "absolute_delta": 19.764,
+        "wilcoxon_statistic": 15.0,
+        "wilcoxon_p_value": 0.03125,
+        "paired_t_statistic": 10.8111,
+        "paired_t_p_value": 0.000208,
+        "cohens_d": 4.8349,
+        "significant_p_lt_0_01": false
+      },
+      "paired_vs_static": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 8.568,
+        "baseline_ci95": [
+          7.3318,
+          9.8042
+        ],
+        "candidate_mean": 79.046,
+        "candidate_ci95": [
+          73.8639,
+          84.2281
+        ],
+        "absolute_delta": 70.478,
+        "wilcoxon_statistic": 15.0,
+        "wilcoxon_p_value": 0.03125,
+        "paired_t_statistic": 40.4855,
+        "paired_t_p_value": 1e-06,
+        "cohens_d": 18.1057,
+        "significant_p_lt_0_01": false
+      }
+    },
+    {
+      "test_id": "X3",
+      "name": "X3 Sudden Surge Waves",
+      "what_it_tests": "Repeated sudden demand surges",
+      "seeds": 5,
+      "trace_hash_sample": "c3747b579a772544c34faa4eb1cfddee7015fb8ba9b08d2d5ea72f1df8ebe678",
+      "summary": {
+        "static": {
+          "emergency_continuity_pct": {
+            "mean": 42.384,
+            "std": 1.0644,
+            "ci95_low": 41.0624,
+            "ci95_high": 43.7056
+          },
+          "longest_outage_s": {
+            "mean": 3.6,
+            "std": 0.2236,
+            "ci95_low": 3.3224,
+            "ci95_high": 3.8776
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.18,
+            "std": 0.0,
+            "ci95_low": 14.18,
+            "ci95_high": 14.18
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 16.846,
+            "std": 2.0804,
+            "ci95_low": 14.2628,
+            "ci95_high": 19.4292
+          },
+          "embb_throughput_mbps": {
+            "mean": 249.7984,
+            "std": 13.5056,
+            "ci95_low": 233.029,
+            "ci95_high": 266.5678
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 94.002,
+            "std": 0.1073,
+            "ci95_low": 93.8687,
+            "ci95_high": 94.1353
+          },
+          "jain_fairness_index": {
+            "mean": 0.9936,
+            "std": 0.0018,
+            "ci95_low": 0.9914,
+            "ci95_high": 0.9958
+          }
+        },
+        "dynamic": {
+          "emergency_continuity_pct": {
+            "mean": 64.526,
+            "std": 2.2919,
+            "ci95_low": 61.6803,
+            "ci95_high": 67.3717
+          },
+          "longest_outage_s": {
+            "mean": 1.6,
+            "std": 0.5477,
+            "ci95_low": 0.9199,
+            "ci95_high": 2.2801
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.3,
+            "std": 0.0,
+            "ci95_low": 14.3,
+            "ci95_high": 14.3
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 5.9638,
+            "std": 1.0631,
+            "ci95_low": 4.6437,
+            "ci95_high": 7.2839
+          },
+          "embb_throughput_mbps": {
+            "mean": 245.608,
+            "std": 13.6311,
+            "ci95_low": 228.6828,
+            "ci95_high": 262.5332
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 93.26,
+            "std": 0.178,
+            "ci95_low": 93.0389,
+            "ci95_high": 93.4811
+          },
+          "jain_fairness_index": {
+            "mean": 0.9993,
+            "std": 0.0002,
+            "ci95_low": 0.9991,
+            "ci95_high": 0.9995
+          }
+        },
+        "slicex_ai": {
+          "emergency_continuity_pct": {
+            "mean": 76.428,
+            "std": 2.1287,
+            "ci95_low": 73.7848,
+            "ci95_high": 79.0712
+          },
+          "longest_outage_s": {
+            "mean": 1.3,
+            "std": 0.2739,
+            "ci95_low": 0.96,
+            "ci95_high": 1.64
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.2992,
+            "std": 0.0018,
+            "ci95_low": 14.297,
+            "ci95_high": 14.3014
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 4.1114,
+            "std": 0.9264,
+            "ci95_low": 2.9611,
+            "ci95_high": 5.2617
+          },
+          "embb_throughput_mbps": {
+            "mean": 240.0718,
+            "std": 13.6651,
+            "ci95_low": 223.1044,
+            "ci95_high": 257.0392
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 83.88,
+            "std": 3.2471,
+            "ci95_low": 79.8482,
+            "ci95_high": 87.9118
+          },
+          "jain_fairness_index": {
+            "mean": 0.9992,
+            "std": 0.0002,
+            "ci95_low": 0.9991,
+            "ci95_high": 0.9994
+          }
+        }
+      },
+      "paired_vs_dynamic": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 64.526,
+        "baseline_ci95": [
+          61.6803,
+          67.3717
+        ],
+        "candidate_mean": 76.428,
+        "candidate_ci95": [
+          73.7848,
+          79.0712
+        ],
+        "absolute_delta": 11.902,
+        "wilcoxon_statistic": 15.0,
+        "wilcoxon_p_value": 0.03125,
+        "paired_t_statistic": 31.6276,
+        "paired_t_p_value": 3e-06,
+        "cohens_d": 14.1443,
+        "significant_p_lt_0_01": false
+      },
+      "paired_vs_static": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 42.384,
+        "baseline_ci95": [
+          41.0624,
+          43.7056
+        ],
+        "candidate_mean": 76.428,
+        "candidate_ci95": [
+          73.7848,
+          79.0712
+        ],
+        "absolute_delta": 34.044,
+        "wilcoxon_statistic": 15.0,
+        "wilcoxon_p_value": 0.03125,
+        "paired_t_statistic": 32.8161,
+        "paired_t_p_value": 3e-06,
+        "cohens_d": 14.6758,
+        "significant_p_lt_0_01": false
+      }
+    },
+    {
+      "test_id": "X4",
+      "name": "X4 Single gNB Failure",
+      "what_it_tests": "Recovery and emergency continuity after one tower failure",
+      "seeds": 5,
+      "trace_hash_sample": "455ab3bced3c4562550fc565c462437983a8504238a205ac143be4c77ea1834e",
+      "summary": {
+        "static": {
+          "emergency_continuity_pct": {
+            "mean": 9.284,
+            "std": 2.2932,
+            "ci95_low": 6.4367,
+            "ci95_high": 12.1313
+          },
+          "longest_outage_s": {
+            "mean": 28.0,
+            "std": 6.6332,
+            "ci95_low": 19.7637,
+            "ci95_high": 36.2363
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.18,
+            "std": 0.0,
+            "ci95_low": 14.18,
+            "ci95_high": 14.18
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 11.109,
+            "std": 1.9918,
+            "ci95_low": 8.6359,
+            "ci95_high": 13.5821
+          },
+          "embb_throughput_mbps": {
+            "mean": 232.9228,
+            "std": 12.3617,
+            "ci95_low": 217.5738,
+            "ci95_high": 248.2718
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 90.832,
+            "std": 0.265,
+            "ci95_low": 90.503,
+            "ci95_high": 91.161
+          },
+          "jain_fairness_index": {
+            "mean": 0.997,
+            "std": 0.0012,
+            "ci95_low": 0.9955,
+            "ci95_high": 0.9985
+          }
+        },
+        "dynamic": {
+          "emergency_continuity_pct": {
+            "mean": 57.618,
+            "std": 4.2614,
+            "ci95_low": 52.3268,
+            "ci95_high": 62.9092
+          },
+          "longest_outage_s": {
+            "mean": 1.5,
+            "std": 0.5,
+            "ci95_low": 0.8792,
+            "ci95_high": 2.1208
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.1828,
+            "std": 0.0164,
+            "ci95_low": 14.1624,
+            "ci95_high": 14.2032
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 4.257,
+            "std": 0.6014,
+            "ci95_low": 3.5103,
+            "ci95_high": 5.0037
+          },
+          "embb_throughput_mbps": {
+            "mean": 232.9228,
+            "std": 12.3617,
+            "ci95_low": 217.5738,
+            "ci95_high": 248.2718
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 95.714,
+            "std": 0.385,
+            "ci95_low": 95.236,
+            "ci95_high": 96.192
+          },
+          "jain_fairness_index": {
+            "mean": 0.9996,
+            "std": 0.0001,
+            "ci95_low": 0.9994,
+            "ci95_high": 0.9997
+          }
+        },
+        "slicex_ai": {
+          "emergency_continuity_pct": {
+            "mean": 84.52,
+            "std": 1.6829,
+            "ci95_low": 82.4304,
+            "ci95_high": 86.6096
+          },
+          "longest_outage_s": {
+            "mean": 0.6,
+            "std": 0.2236,
+            "ci95_low": 0.3224,
+            "ci95_high": 0.8776
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.0696,
+            "std": 0.0106,
+            "ci95_low": 14.0564,
+            "ci95_high": 14.0828
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 1.2498,
+            "std": 0.2439,
+            "ci95_low": 0.9469,
+            "ci95_high": 1.5527
+          },
+          "embb_throughput_mbps": {
+            "mean": 231.12,
+            "std": 12.4549,
+            "ci95_low": 215.6551,
+            "ci95_high": 246.5849
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 85.382,
+            "std": 2.9001,
+            "ci95_low": 81.781,
+            "ci95_high": 88.983
+          },
+          "jain_fairness_index": {
+            "mean": 1.0,
+            "std": 0.0,
+            "ci95_low": 1.0,
+            "ci95_high": 1.0
+          }
+        }
+      },
+      "paired_vs_dynamic": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 57.618,
+        "baseline_ci95": [
+          52.3268,
+          62.9092
+        ],
+        "candidate_mean": 84.52,
+        "candidate_ci95": [
+          82.4304,
+          86.6096
+        ],
+        "absolute_delta": 26.902,
+        "wilcoxon_statistic": 15.0,
+        "wilcoxon_p_value": 0.03125,
+        "paired_t_statistic": 12.7095,
+        "paired_t_p_value": 0.00011,
+        "cohens_d": 5.6839,
+        "significant_p_lt_0_01": false
+      },
+      "paired_vs_static": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 9.284,
+        "baseline_ci95": [
+          6.4367,
+          12.1313
+        ],
+        "candidate_mean": 84.52,
+        "candidate_ci95": [
+          82.4304,
+          86.6096
+        ],
+        "absolute_delta": 75.236,
+        "wilcoxon_statistic": 15.0,
+        "wilcoxon_p_value": 0.03125,
+        "paired_t_statistic": 52.6218,
+        "paired_t_p_value": 0.0,
+        "cohens_d": 23.5332,
+        "significant_p_lt_0_01": false
+      }
+    },
+    {
+      "test_id": "X5",
+      "name": "X5 Moving Ambulance Handover",
+      "what_it_tests": "URLLC continuity during ambulance mobility and handover",
+      "seeds": 5,
+      "trace_hash_sample": "0ae565f816d7c34348a5610a21f7969c09bccbf39bb944c9a25798ace29944ee",
+      "summary": {
+        "static": {
+          "emergency_continuity_pct": {
+            "mean": 6.902,
+            "std": 0.5322,
+            "ci95_low": 6.2412,
+            "ci95_high": 7.5628
+          },
+          "longest_outage_s": {
+            "mean": 39.1,
+            "std": 0.2236,
+            "ci95_low": 38.8224,
+            "ci95_high": 39.3776
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.18,
+            "std": 0.0,
+            "ci95_low": 14.18,
+            "ci95_high": 14.18
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 19.7324,
+            "std": 2.4681,
+            "ci95_low": 16.6678,
+            "ci95_high": 22.797
+          },
+          "embb_throughput_mbps": {
+            "mean": 264.1388,
+            "std": 13.9047,
+            "ci95_low": 246.8739,
+            "ci95_high": 281.4037
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 90.12,
+            "std": 0.0849,
+            "ci95_low": 90.0146,
+            "ci95_high": 90.2254
+          },
+          "jain_fairness_index": {
+            "mean": 0.9914,
+            "std": 0.0025,
+            "ci95_low": 0.9883,
+            "ci95_high": 0.9944
+          }
+        },
+        "dynamic": {
+          "emergency_continuity_pct": {
+            "mean": 54.76,
+            "std": 1.8816,
+            "ci95_low": 52.4237,
+            "ci95_high": 57.0963
+          },
+          "longest_outage_s": {
+            "mean": 1.9,
+            "std": 0.4183,
+            "ci95_low": 1.3806,
+            "ci95_high": 2.4194
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.2564,
+            "std": 0.0751,
+            "ci95_low": 14.1631,
+            "ci95_high": 14.3497
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 5.8426,
+            "std": 1.138,
+            "ci95_low": 4.4296,
+            "ci95_high": 7.2556
+          },
+          "embb_throughput_mbps": {
+            "mean": 258.1536,
+            "std": 14.4908,
+            "ci95_low": 240.1609,
+            "ci95_high": 276.1463
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 89.976,
+            "std": 0.1315,
+            "ci95_low": 89.8128,
+            "ci95_high": 90.1392
+          },
+          "jain_fairness_index": {
+            "mean": 0.9991,
+            "std": 0.0003,
+            "ci95_low": 0.9987,
+            "ci95_high": 0.9994
+          }
+        },
+        "slicex_ai": {
+          "emergency_continuity_pct": {
+            "mean": 80.236,
+            "std": 2.4676,
+            "ci95_low": 77.172,
+            "ci95_high": 83.3
+          },
+          "longest_outage_s": {
+            "mean": 0.7,
+            "std": 0.2739,
+            "ci95_low": 0.36,
+            "ci95_high": 1.04
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.0344,
+            "std": 0.009,
+            "ci95_low": 14.0232,
+            "ci95_high": 14.0456
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 1.5066,
+            "std": 0.4961,
+            "ci95_low": 0.8906,
+            "ci95_high": 2.1226
+          },
+          "embb_throughput_mbps": {
+            "mean": 251.4266,
+            "std": 14.4974,
+            "ci95_low": 233.4258,
+            "ci95_high": 269.4274
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 81.19,
+            "std": 3.3533,
+            "ci95_low": 77.0263,
+            "ci95_high": 85.3537
+          },
+          "jain_fairness_index": {
+            "mean": 0.9984,
+            "std": 0.0005,
+            "ci95_low": 0.9978,
+            "ci95_high": 0.999
+          }
+        }
+      },
+      "paired_vs_dynamic": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 54.76,
+        "baseline_ci95": [
+          52.4237,
+          57.0963
+        ],
+        "candidate_mean": 80.236,
+        "candidate_ci95": [
+          77.172,
+          83.3
+        ],
+        "absolute_delta": 25.476,
+        "wilcoxon_statistic": 15.0,
+        "wilcoxon_p_value": 0.03125,
+        "paired_t_statistic": 28.6082,
+        "paired_t_p_value": 4e-06,
+        "cohens_d": 12.794,
+        "significant_p_lt_0_01": false
+      },
+      "paired_vs_static": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 6.902,
+        "baseline_ci95": [
+          6.2412,
+          7.5628
+        ],
+        "candidate_mean": 80.236,
+        "candidate_ci95": [
+          77.172,
+          83.3
+        ],
+        "absolute_delta": 73.334,
+        "wilcoxon_statistic": 15.0,
+        "wilcoxon_p_value": 0.03125,
+        "paired_t_statistic": 70.689,
+        "paired_t_p_value": 0.0,
+        "cohens_d": 31.6131,
+        "significant_p_lt_0_01": false
+      }
+    },
+    {
+      "test_id": "X6",
+      "name": "X6 Combined Crisis + Failover",
+      "what_it_tests": "Overlapping crisis conditions and critical tower failure",
+      "seeds": 5,
+      "trace_hash_sample": "62d22977a8008321b747cbcaf11c1a0ea0c44b3cf1139f7da19113cb3e1df429",
+      "summary": {
+        "static": {
+          "emergency_continuity_pct": {
+            "mean": 7.14,
+            "std": 0.0,
+            "ci95_low": 7.14,
+            "ci95_high": 7.14
+          },
+          "longest_outage_s": {
+            "mean": 39.0,
+            "std": 0.0,
+            "ci95_low": 39.0,
+            "ci95_high": 39.0
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.258,
+            "std": 0.0,
+            "ci95_low": 14.258,
+            "ci95_high": 14.258
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 23.892,
+            "std": 2.3683,
+            "ci95_low": 20.9513,
+            "ci95_high": 26.8327
+          },
+          "embb_throughput_mbps": {
+            "mean": 277.6434,
+            "std": 10.4242,
+            "ci95_low": 264.7001,
+            "ci95_high": 290.5867
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 90.48,
+            "std": 0.0,
+            "ci95_low": 90.48,
+            "ci95_high": 90.48
+          },
+          "jain_fairness_index": {
+            "mean": 0.9876,
+            "std": 0.003,
+            "ci95_low": 0.9839,
+            "ci95_high": 0.9913
+          }
+        },
+        "dynamic": {
+          "emergency_continuity_pct": {
+            "mean": 54.998,
+            "std": 3.1931,
+            "ci95_low": 51.0332,
+            "ci95_high": 58.9628
+          },
+          "longest_outage_s": {
+            "mean": 1.8,
+            "std": 0.2739,
+            "ci95_low": 1.46,
+            "ci95_high": 2.14
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.0916,
+            "std": 0.009,
+            "ci95_low": 14.0805,
+            "ci95_high": 14.1027
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 4.532,
+            "std": 0.4417,
+            "ci95_low": 3.9836,
+            "ci95_high": 5.0804
+          },
+          "embb_throughput_mbps": {
+            "mean": 268.8656,
+            "std": 10.5268,
+            "ci95_low": 255.7949,
+            "ci95_high": 281.9363
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 90.216,
+            "std": 0.2147,
+            "ci95_low": 89.9495,
+            "ci95_high": 90.4825
+          },
+          "jain_fairness_index": {
+            "mean": 0.9977,
+            "std": 0.0009,
+            "ci95_low": 0.9966,
+            "ci95_high": 0.9987
+          }
+        },
+        "slicex_ai": {
+          "emergency_continuity_pct": {
+            "mean": 79.522,
+            "std": 3.51,
+            "ci95_low": 75.1638,
+            "ci95_high": 83.8802
+          },
+          "longest_outage_s": {
+            "mean": 1.0,
+            "std": 0.3536,
+            "ci95_low": 0.561,
+            "ci95_high": 1.439
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.0176,
+            "std": 0.0067,
+            "ci95_low": 14.0093,
+            "ci95_high": 14.0259
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 1.511,
+            "std": 0.2145,
+            "ci95_low": 1.2447,
+            "ci95_high": 1.7773
+          },
+          "embb_throughput_mbps": {
+            "mean": 261.6476,
+            "std": 10.8169,
+            "ci95_low": 248.2166,
+            "ci95_high": 275.0786
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 76.288,
+            "std": 2.4807,
+            "ci95_low": 73.2077,
+            "ci95_high": 79.3683
+          },
+          "jain_fairness_index": {
+            "mean": 0.996,
+            "std": 0.0014,
+            "ci95_low": 0.9943,
+            "ci95_high": 0.9977
+          }
+        }
+      },
+      "paired_vs_dynamic": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 54.998,
+        "baseline_ci95": [
+          51.0332,
+          58.9628
+        ],
+        "candidate_mean": 79.522,
+        "candidate_ci95": [
+          75.1638,
+          83.8802
+        ],
+        "absolute_delta": 24.524,
+        "wilcoxon_statistic": 15.0,
+        "wilcoxon_p_value": 0.03125,
+        "paired_t_statistic": 15.5342,
+        "paired_t_p_value": 5e-05,
+        "cohens_d": 6.9471,
+        "significant_p_lt_0_01": false
+      },
+      "paired_vs_static": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 7.14,
+        "baseline_ci95": [
+          7.14,
+          7.14
+        ],
+        "candidate_mean": 79.522,
+        "candidate_ci95": [
+          75.1638,
+          83.8802
+        ],
+        "absolute_delta": 72.382,
+        "wilcoxon_statistic": 15.0,
+        "wilcoxon_p_value": 0.03125,
+        "paired_t_statistic": 46.1115,
+        "paired_t_p_value": 1e-06,
+        "cohens_d": 20.6217,
+        "significant_p_lt_0_01": false
+      }
+    },
+    {
+      "test_id": "X7",
+      "name": "X7 Stadium 4K Surge",
+      "what_it_tests": "High eMBB demand with multiple users/streams",
+      "seeds": 5,
+      "trace_hash_sample": "2da901be0d1994ebbc0a199977a64f283c80f563d0a4f123308caab31cf71586",
+      "summary": {
+        "static": {
+          "emergency_continuity_pct": {
+            "mean": 98.572,
+            "std": 2.1287,
+            "ci95_low": 95.9288,
+            "ci95_high": 101.2152
+          },
+          "longest_outage_s": {
+            "mean": 0.3,
+            "std": 0.4472,
+            "ci95_low": -0.2553,
+            "ci95_high": 0.8553
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 4.691,
+            "std": 1.7224,
+            "ci95_low": 2.5524,
+            "ci95_high": 6.8296
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 0.0202,
+            "std": 0.0351,
+            "ci95_low": -0.0234,
+            "ci95_high": 0.0638
+          },
+          "embb_throughput_mbps": {
+            "mean": 347.1896,
+            "std": 12.9708,
+            "ci95_low": 331.0842,
+            "ci95_high": 363.295
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 90.12,
+            "std": 0.0,
+            "ci95_low": 90.12,
+            "ci95_high": 90.12
+          },
+          "jain_fairness_index": {
+            "mean": 0.9947,
+            "std": 0.0006,
+            "ci95_low": 0.994,
+            "ci95_high": 0.9954
+          }
+        },
+        "dynamic": {
+          "emergency_continuity_pct": {
+            "mean": 83.57,
+            "std": 3.5141,
+            "ci95_low": 79.2067,
+            "ci95_high": 87.9333
+          },
+          "longest_outage_s": {
+            "mean": 0.6,
+            "std": 0.2236,
+            "ci95_low": 0.3224,
+            "ci95_high": 0.8776
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.3,
+            "std": 0.0,
+            "ci95_low": 14.3,
+            "ci95_high": 14.3
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 0.5264,
+            "std": 0.3286,
+            "ci95_low": 0.1183,
+            "ci95_high": 0.9345
+          },
+          "embb_throughput_mbps": {
+            "mean": 356.1458,
+            "std": 13.0124,
+            "ci95_low": 339.9887,
+            "ci95_high": 372.3029
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 90.048,
+            "std": 0.1073,
+            "ci95_low": 89.9147,
+            "ci95_high": 90.1813
+          },
+          "jain_fairness_index": {
+            "mean": 0.9964,
+            "std": 0.0004,
+            "ci95_low": 0.9958,
+            "ci95_high": 0.9969
+          }
+        },
+        "slicex_ai": {
+          "emergency_continuity_pct": {
+            "mean": 84.046,
+            "std": 3.1074,
+            "ci95_low": 80.1877,
+            "ci95_high": 87.9043
+          },
+          "longest_outage_s": {
+            "mean": 0.5,
+            "std": 0.0,
+            "ci95_low": 0.5,
+            "ci95_high": 0.5
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.2992,
+            "std": 0.0018,
+            "ci95_low": 14.297,
+            "ci95_high": 14.3014
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 0.439,
+            "std": 0.2417,
+            "ci95_low": 0.1389,
+            "ci95_high": 0.7391
+          },
+          "embb_throughput_mbps": {
+            "mean": 350.6508,
+            "std": 12.5816,
+            "ci95_low": 335.0286,
+            "ci95_high": 366.273
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 64.786,
+            "std": 5.5587,
+            "ci95_low": 57.8839,
+            "ci95_high": 71.6881
+          },
+          "jain_fairness_index": {
+            "mean": 0.9955,
+            "std": 0.0004,
+            "ci95_low": 0.9949,
+            "ci95_high": 0.996
+          }
+        }
+      },
+      "paired_vs_dynamic": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 83.57,
+        "baseline_ci95": [
+          79.2067,
+          87.9333
+        ],
+        "candidate_mean": 84.046,
+        "candidate_ci95": [
+          80.1877,
+          87.9043
+        ],
+        "absolute_delta": 0.476,
+        "wilcoxon_statistic": 3.0,
+        "wilcoxon_p_value": 0.25,
+        "paired_t_statistic": 1.633,
+        "paired_t_p_value": 0.088904,
+        "cohens_d": 0.7303,
+        "significant_p_lt_0_01": false
+      },
+      "paired_vs_static": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 98.572,
+        "baseline_ci95": [
+          95.9288,
+          101.2152
+        ],
+        "candidate_mean": 84.046,
+        "candidate_ci95": [
+          80.1877,
+          87.9043
+        ],
+        "absolute_delta": -14.526,
+        "wilcoxon_statistic": 0.0,
+        "wilcoxon_p_value": 1.0,
+        "paired_t_statistic": -6.996,
+        "paired_t_p_value": 0.998902,
+        "cohens_d": -3.1287,
+        "significant_p_lt_0_01": false
+      }
+    },
+    {
+      "test_id": "X8",
+      "name": "X8 10,000-Device IoT Storm",
+      "what_it_tests": "Large mMTC population/report storm",
+      "seeds": 5,
+      "trace_hash_sample": "1a8dea43c4da386c4ffa8a166b63ce704c64d75ed8ae09cedbd3738b3431c6b4",
+      "summary": {
+        "static": {
+          "emergency_continuity_pct": {
+            "mean": 97.858,
+            "std": 2.1287,
+            "ci95_low": 95.2148,
+            "ci95_high": 100.5012
+          },
+          "longest_outage_s": {
+            "mean": 0.4,
+            "std": 0.4183,
+            "ci95_low": -0.1194,
+            "ci95_high": 0.9194
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 5.4416,
+            "std": 2.0685,
+            "ci95_low": 2.8732,
+            "ci95_high": 8.01
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 0.023,
+            "std": 0.0273,
+            "ci95_low": -0.0108,
+            "ci95_high": 0.0568
+          },
+          "embb_throughput_mbps": {
+            "mean": 232.8206,
+            "std": 12.4131,
+            "ci95_low": 217.4077,
+            "ci95_high": 248.2335
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 80.528,
+            "std": 0.0657,
+            "ci95_low": 80.4464,
+            "ci95_high": 80.6096
+          },
+          "jain_fairness_index": {
+            "mean": 0.8653,
+            "std": 0.0064,
+            "ci95_low": 0.8573,
+            "ci95_high": 0.8732
+          }
+        },
+        "dynamic": {
+          "emergency_continuity_pct": {
+            "mean": 82.378,
+            "std": 1.5516,
+            "ci95_low": 80.4515,
+            "ci95_high": 84.3045
+          },
+          "longest_outage_s": {
+            "mean": 0.5,
+            "std": 0.0,
+            "ci95_low": 0.5,
+            "ci95_high": 0.5
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.3,
+            "std": 0.0,
+            "ci95_low": 14.3,
+            "ci95_high": 14.3
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 0.691,
+            "std": 0.5967,
+            "ci95_low": -0.0499,
+            "ci95_high": 1.4319
+          },
+          "embb_throughput_mbps": {
+            "mean": 232.6272,
+            "std": 12.4371,
+            "ci95_low": 217.1845,
+            "ci95_high": 248.0699
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 90.0,
+            "std": 0.502,
+            "ci95_low": 89.3767,
+            "ci95_high": 90.6233
+          },
+          "jain_fairness_index": {
+            "mean": 0.996,
+            "std": 0.0014,
+            "ci95_low": 0.9942,
+            "ci95_high": 0.9978
+          }
+        },
+        "slicex_ai": {
+          "emergency_continuity_pct": {
+            "mean": 83.33,
+            "std": 1.19,
+            "ci95_low": 81.8524,
+            "ci95_high": 84.8076
+          },
+          "longest_outage_s": {
+            "mean": 0.5,
+            "std": 0.0,
+            "ci95_low": 0.5,
+            "ci95_high": 0.5
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.3,
+            "std": 0.0,
+            "ci95_low": 14.3,
+            "ci95_high": 14.3
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 0.555,
+            "std": 0.5356,
+            "ci95_low": -0.11,
+            "ci95_high": 1.22
+          },
+          "embb_throughput_mbps": {
+            "mean": 231.6874,
+            "std": 12.1027,
+            "ci95_low": 216.6599,
+            "ci95_high": 246.7149
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 81.76,
+            "std": 2.2293,
+            "ci95_low": 78.992,
+            "ci95_high": 84.528
+          },
+          "jain_fairness_index": {
+            "mean": 0.995,
+            "std": 0.0017,
+            "ci95_low": 0.9928,
+            "ci95_high": 0.9971
+          }
+        }
+      },
+      "paired_vs_dynamic": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 82.378,
+        "baseline_ci95": [
+          80.4515,
+          84.3045
+        ],
+        "candidate_mean": 83.33,
+        "candidate_ci95": [
+          81.8524,
+          84.8076
+        ],
+        "absolute_delta": 0.952,
+        "wilcoxon_statistic": 6.0,
+        "wilcoxon_p_value": 0.125,
+        "paired_t_statistic": 2.1381,
+        "paired_t_p_value": 0.04965,
+        "cohens_d": 0.9562,
+        "significant_p_lt_0_01": false
+      },
+      "paired_vs_static": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 97.858,
+        "baseline_ci95": [
+          95.2148,
+          100.5012
+        ],
+        "candidate_mean": 83.33,
+        "candidate_ci95": [
+          81.8524,
+          84.8076
+        ],
+        "absolute_delta": -14.528,
+        "wilcoxon_statistic": 0.0,
+        "wilcoxon_p_value": 1.0,
+        "paired_t_statistic": -20.9372,
+        "paired_t_p_value": 0.999985,
+        "cohens_d": -9.3634,
+        "significant_p_lt_0_01": false
+      }
+    },
+    {
+      "test_id": "X9",
+      "name": "X9 Two-gNB Cascade Outage",
+      "what_it_tests": "Severe multi-cell infrastructure failure",
+      "seeds": 5,
+      "trace_hash_sample": "a0909b82c8b354e3fa2f728d1d8ea5bbcd85bdf73b01578e3f43195225c1d26f",
+      "summary": {
+        "static": {
+          "emergency_continuity_pct": {
+            "mean": 4.76,
+            "std": 0.0,
+            "ci95_low": 4.76,
+            "ci95_high": 4.76
+          },
+          "longest_outage_s": {
+            "mean": 40.0,
+            "std": 0.0,
+            "ci95_low": 40.0,
+            "ci95_high": 40.0
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.18,
+            "std": 0.0,
+            "ci95_low": 14.18,
+            "ci95_high": 14.18
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 27.9468,
+            "std": 1.6078,
+            "ci95_low": 25.9504,
+            "ci95_high": 29.9432
+          },
+          "embb_throughput_mbps": {
+            "mean": 300.1826,
+            "std": 13.6966,
+            "ci95_low": 283.176,
+            "ci95_high": 317.1892
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 90.026,
+            "std": 0.4785,
+            "ci95_low": 89.4318,
+            "ci95_high": 90.6202
+          },
+          "jain_fairness_index": {
+            "mean": 0.9825,
+            "std": 0.0022,
+            "ci95_low": 0.9797,
+            "ci95_high": 0.9853
+          }
+        },
+        "dynamic": {
+          "emergency_continuity_pct": {
+            "mean": 58.33,
+            "std": 2.5244,
+            "ci95_low": 55.1956,
+            "ci95_high": 61.4644
+          },
+          "longest_outage_s": {
+            "mean": 1.6,
+            "std": 0.5477,
+            "ci95_low": 0.9199,
+            "ci95_high": 2.2801
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.0582,
+            "std": 0.0536,
+            "ci95_low": 13.9916,
+            "ci95_high": 14.1248
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 4.1256,
+            "std": 0.5258,
+            "ci95_low": 3.4727,
+            "ci95_high": 4.7785
+          },
+          "embb_throughput_mbps": {
+            "mean": 287.9226,
+            "std": 14.6251,
+            "ci95_low": 269.7632,
+            "ci95_high": 306.082
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 90.12,
+            "std": 0.0849,
+            "ci95_low": 90.0146,
+            "ci95_high": 90.2254
+          },
+          "jain_fairness_index": {
+            "mean": 0.9969,
+            "std": 0.0011,
+            "ci95_low": 0.9955,
+            "ci95_high": 0.9983
+          }
+        },
+        "slicex_ai": {
+          "emergency_continuity_pct": {
+            "mean": 81.426,
+            "std": 3.4284,
+            "ci95_low": 77.1691,
+            "ci95_high": 85.6829
+          },
+          "longest_outage_s": {
+            "mean": 0.9,
+            "std": 0.4183,
+            "ci95_low": 0.3806,
+            "ci95_high": 1.4194
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 13.988,
+            "std": 0.0121,
+            "ci95_low": 13.973,
+            "ci95_high": 14.003
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 1.2218,
+            "std": 0.3349,
+            "ci95_low": 0.806,
+            "ci95_high": 1.6376
+          },
+          "embb_throughput_mbps": {
+            "mean": 279.461,
+            "std": 14.2357,
+            "ci95_low": 261.785,
+            "ci95_high": 297.137
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 69.618,
+            "std": 3.0434,
+            "ci95_low": 65.8391,
+            "ci95_high": 73.3969
+          },
+          "jain_fairness_index": {
+            "mean": 0.9948,
+            "std": 0.0015,
+            "ci95_low": 0.9929,
+            "ci95_high": 0.9967
+          }
+        }
+      },
+      "paired_vs_dynamic": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 58.33,
+        "baseline_ci95": [
+          55.1956,
+          61.4644
+        ],
+        "candidate_mean": 81.426,
+        "candidate_ci95": [
+          77.1691,
+          85.6829
+        ],
+        "absolute_delta": 23.096,
+        "wilcoxon_statistic": 15.0,
+        "wilcoxon_p_value": 0.03125,
+        "paired_t_statistic": 18.8511,
+        "paired_t_p_value": 2.3e-05,
+        "cohens_d": 8.4305,
+        "significant_p_lt_0_01": false
+      },
+      "paired_vs_static": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 4.76,
+        "baseline_ci95": [
+          4.76,
+          4.76
+        ],
+        "candidate_mean": 81.426,
+        "candidate_ci95": [
+          77.1691,
+          85.6829
+        ],
+        "absolute_delta": 76.666,
+        "wilcoxon_statistic": 15.0,
+        "wilcoxon_p_value": 0.03125,
+        "paired_t_statistic": 50.0037,
+        "paired_t_p_value": 0.0,
+        "cohens_d": 22.3623,
+        "significant_p_lt_0_01": false
+      }
+    },
+    {
+      "test_id": "X10",
+      "name": "X10 Noisy-Neighbour Interference",
+      "what_it_tests": "Reduced usable capacity and isolation-leak model",
+      "seeds": 5,
+      "trace_hash_sample": "55e582717398845cd4f654ad584007f8c1057f182e2194ab0e8938fbb36e651a",
+      "summary": {
+        "static": {
+          "emergency_continuity_pct": {
+            "mean": 4.284,
+            "std": 0.6518,
+            "ci95_low": 3.4747,
+            "ci95_high": 5.0933
+          },
+          "longest_outage_s": {
+            "mean": 40.1,
+            "std": 0.2236,
+            "ci95_low": 39.8224,
+            "ci95_high": 40.3776
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.258,
+            "std": 0.0,
+            "ci95_low": 14.258,
+            "ci95_high": 14.258
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 25.3182,
+            "std": 3.1657,
+            "ci95_low": 21.3875,
+            "ci95_high": 29.2489
+          },
+          "embb_throughput_mbps": {
+            "mean": 277.2376,
+            "std": 8.8848,
+            "ci95_low": 266.2057,
+            "ci95_high": 288.2695
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 80.666,
+            "std": 0.0602,
+            "ci95_low": 80.5912,
+            "ci95_high": 80.7408
+          },
+          "jain_fairness_index": {
+            "mean": 0.8846,
+            "std": 0.0076,
+            "ci95_low": 0.8752,
+            "ci95_high": 0.894
+          }
+        },
+        "dynamic": {
+          "emergency_continuity_pct": {
+            "mean": 46.668,
+            "std": 3.8926,
+            "ci95_low": 41.8347,
+            "ci95_high": 51.5013
+          },
+          "longest_outage_s": {
+            "mean": 2.5,
+            "std": 0.3536,
+            "ci95_low": 2.061,
+            "ci95_high": 2.939
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.1508,
+            "std": 0.0178,
+            "ci95_low": 14.1287,
+            "ci95_high": 14.1729
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 5.4656,
+            "std": 1.2985,
+            "ci95_low": 3.8533,
+            "ci95_high": 7.0779
+          },
+          "embb_throughput_mbps": {
+            "mean": 264.116,
+            "std": 8.7399,
+            "ci95_low": 253.264,
+            "ci95_high": 274.968
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 89.69,
+            "std": 0.3632,
+            "ci95_low": 89.2391,
+            "ci95_high": 90.1409
+          },
+          "jain_fairness_index": {
+            "mean": 0.97,
+            "std": 0.002,
+            "ci95_low": 0.9675,
+            "ci95_high": 0.9725
+          }
+        },
+        "slicex_ai": {
+          "emergency_continuity_pct": {
+            "mean": 78.57,
+            "std": 3.3658,
+            "ci95_low": 74.3908,
+            "ci95_high": 82.7492
+          },
+          "longest_outage_s": {
+            "mean": 1.0,
+            "std": 0.3536,
+            "ci95_low": 0.561,
+            "ci95_high": 1.439
+          },
+          "urllc_p99_delay_ms": {
+            "mean": 14.0558,
+            "std": 0.0036,
+            "ci95_low": 14.0514,
+            "ci95_high": 14.0602
+          },
+          "urllc_packet_loss_pct": {
+            "mean": 1.8888,
+            "std": 0.6158,
+            "ci95_low": 1.1241,
+            "ci95_high": 2.6535
+          },
+          "embb_throughput_mbps": {
+            "mean": 262.427,
+            "std": 8.9385,
+            "ci95_low": 251.3284,
+            "ci95_high": 273.5256
+          },
+          "overall_sla_compliance_pct": {
+            "mean": 78.474,
+            "std": 3.6004,
+            "ci95_low": 74.0035,
+            "ci95_high": 82.9445
+          },
+          "jain_fairness_index": {
+            "mean": 0.9567,
+            "std": 0.0019,
+            "ci95_low": 0.9543,
+            "ci95_high": 0.9591
+          }
+        }
+      },
+      "paired_vs_dynamic": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 46.668,
+        "baseline_ci95": [
+          41.8347,
+          51.5013
+        ],
+        "candidate_mean": 78.57,
+        "candidate_ci95": [
+          74.3908,
+          82.7492
+        ],
+        "absolute_delta": 31.902,
+        "wilcoxon_statistic": 15.0,
+        "wilcoxon_p_value": 0.03125,
+        "paired_t_statistic": 13.8623,
+        "paired_t_p_value": 7.8e-05,
+        "cohens_d": 6.1994,
+        "significant_p_lt_0_01": false
+      },
+      "paired_vs_static": {
+        "n": 5,
+        "direction": "higher_is_better",
+        "baseline_mean": 4.284,
+        "baseline_ci95": [
+          3.4747,
+          5.0933
+        ],
+        "candidate_mean": 78.57,
+        "candidate_ci95": [
+          74.3908,
+          82.7492
+        ],
+        "absolute_delta": 74.286,
+        "wilcoxon_statistic": 15.0,
+        "wilcoxon_p_value": 0.03125,
+        "paired_t_statistic": 45.7724,
+        "paired_t_p_value": 1e-06,
+        "cohens_d": 20.47,
+        "significant_p_lt_0_01": false
+      }
+    }
+  ],
+  "ablations_x2_x5_x6": [
+    {
+      "variant_id": "full_slicex_ai",
+      "label": "Full SliceX AI",
+      "tests": [
+        "X2",
+        "X5",
+        "X6"
+      ],
+      "seeds": 5,
+      "continuity_pct": 79.6013,
+      "continuity_ci95": [
+        77.8075,
+        81.3952
+      ],
+      "p95_urllc_delay_ms": 7.2147,
+      "p95_delay_ci95": [
+        6.0176,
+        8.4119
+      ]
+    },
+    {
+      "variant_id": "median_only",
+      "label": "Median-only forecast (no P99)",
+      "tests": [
+        "X2",
+        "X5",
+        "X6"
+      ],
+      "seeds": 5,
+      "continuity_pct": 10.3947,
+      "continuity_ci95": [
+        8.8684,
+        11.921
+      ],
+      "p95_urllc_delay_ms": 14.1369,
+      "p95_delay_ci95": [
+        14.1233,
+        14.1505
+      ]
+    },
+    {
+      "variant_id": "no_safety_controller",
+      "label": "No safety controller",
+      "tests": [
+        "X2",
+        "X5",
+        "X6"
+      ],
+      "seeds": 5,
+      "continuity_pct": 65.398,
+      "continuity_ci95": [
+        63.2758,
+        67.5202
+      ],
+      "p95_urllc_delay_ms": 12.9469,
+      "p95_delay_ci95": [
+        11.9234,
+        13.9705
+      ]
+    },
+    {
+      "variant_id": "no_forecast",
+      "label": "No forecast (last observed demand)",
+      "tests": [
+        "X2",
+        "X5",
+        "X6"
+      ],
+      "seeds": 5,
+      "continuity_pct": 67.7007,
+      "continuity_ci95": [
+        65.3918,
+        70.0095
+      ],
+      "p95_urllc_delay_ms": 11.7677,
+      "p95_delay_ci95": [
+        10.2809,
+        13.2545
+      ]
+    },
+    {
+      "variant_id": "no_route_prereservation",
+      "label": "No route pre-reservation",
+      "tests": [
+        "X2",
+        "X5",
+        "X6"
+      ],
+      "seeds": 5,
+      "continuity_pct": 75.3173,
+      "continuity_ci95": [
+        73.0012,
+        77.6335
+      ],
+      "p95_urllc_delay_ms": 8.1375,
+      "p95_delay_ci95": [
+        7.0427,
+        9.2323
+      ]
+    },
+    {
+      "variant_id": "equal_slice_weights",
+      "label": "Equal slice weights",
+      "tests": [
+        "X2",
+        "X5",
+        "X6"
+      ],
+      "seeds": 5,
+      "continuity_pct": 79.6013,
+      "continuity_ci95": [
+        77.8075,
+        81.3952
+      ],
+      "p95_urllc_delay_ms": 7.2147,
+      "p95_delay_ci95": [
+        6.0176,
+        8.4119
+      ]
+    }
+  ],
+  "source_reference": {
+    "data_origin": "source_reference_prd_section_30",
+    "source_citation": "SliceX AI Complete PRD v2.0 (Section 30) & Judge Prep Guide (commit f7821f4)",
+    "disclaimer": "Source-reported reference benchmarks from the supplied PDFs. Compare against newly measured outputs below; never treat reference tables as live measurements.",
+    "city_cyclone_day_10seeds": [
+      {
+        "allocator": "Static slicing",
+        "emergency_continuity_pct": 28.6,
+        "emergency_p95_delay_ms": 20.4,
+        "embb_demand_served_pct": 46.9,
+        "mmtc_delivered_pct": 19.1
+      },
+      {
+        "allocator": "Reactive Dynamic",
+        "emergency_continuity_pct": 66.7,
+        "emergency_p95_delay_ms": 10.6,
+        "embb_demand_served_pct": 50.5,
+        "mmtc_delivered_pct": 34.2
+      },
+      {
+        "allocator": "SliceX AI",
+        "emergency_continuity_pct": 98.9,
+        "emergency_p95_delay_ms": 1.9,
+        "embb_demand_served_pct": 57.2,
+        "mmtc_delivered_pct": 32.9
+      },
+      {
+        "allocator": "SliceX AI (rule-based forecast)",
+        "emergency_continuity_pct": 97.2,
+        "emergency_p95_delay_ms": 2.3,
+        "embb_demand_served_pct": 57.2,
+        "mmtc_delivered_pct": 32.9
+      }
+    ],
+    "city_stress_ambulances_5seeds": [
+      {
+        "ambulances": 5,
+        "static": 100.0,
+        "dynamic": 98.1,
+        "slicex_ai": 99.5
+      },
+      {
+        "ambulances": 10,
+        "static": 39.2,
+        "dynamic": 75.1,
+        "slicex_ai": 99.6
+      },
+      {
+        "ambulances": 15,
+        "static": 27.9,
+        "dynamic": 66.1,
+        "slicex_ai": 99.0
+      },
+      {
+        "ambulances": 20,
+        "static": 5.2,
+        "dynamic": 52.6,
+        "slicex_ai": 95.0
+      },
+      {
+        "ambulances": 25,
+        "static": 2.4,
+        "dynamic": 28.4,
+        "slicex_ai": 56.6
+      }
+    ],
+    "cell_x1_x10_aggregate_30seeds": {
+      "emergency_continuity_pct": {
+        "static": 45.34,
+        "dynamic": 59.74,
+        "slicex_ai": 79.67
+      },
+      "longest_outage_s": {
+        "static": 9.04,
+        "dynamic": 4.71,
+        "slicex_ai": 2.11
+      },
+      "urllc_p99_delay_ms": {
+        "static": 16.75,
+        "dynamic": 9.28,
+        "slicex_ai": 5.06
+      },
+      "urllc_packet_loss_pct": {
+        "static": 26.92,
+        "dynamic": 4.15,
+        "slicex_ai": 1.93
+      },
+      "embb_throughput_mbps": {
+        "static": 161.23,
+        "dynamic": 133.33,
+        "slicex_ai": 121.15
+      },
+      "overall_sla_compliance_pct": {
+        "static": 54.69,
+        "dynamic": 60.43,
+        "slicex_ai": 60.37
+      },
+      "jain_fairness_index": {
+        "static": 0.957,
+        "dynamic": 0.962,
+        "slicex_ai": 0.937
+      }
+    },
+    "cell_ablation_x2_x5_x6_30seeds": [
+      {
+        "variant": "Full SliceX AI",
+        "continuity_pct": 77.06,
+        "p95_urllc_delay_ms": 4.66
+      },
+      {
+        "variant": "Median-only forecast (no P99)",
+        "continuity_pct": 29.13,
+        "p95_urllc_delay_ms": 7.43
+      },
+      {
+        "variant": "No safety controller",
+        "continuity_pct": 44.32,
+        "p95_urllc_delay_ms": 8.14
+      },
+      {
+        "variant": "No forecast (last observed demand)",
+        "continuity_pct": 67.09,
+        "p95_urllc_delay_ms": 7.48
+      },
+      {
+        "variant": "No route pre-reservation",
+        "continuity_pct": 77.06,
+        "p95_urllc_delay_ms": 4.69
+      },
+      {
+        "variant": "Equal slice weights",
+        "continuity_pct": 77.06,
+        "p95_urllc_delay_ms": 4.66
+      }
+    ],
+    "cell_x1_x10_per_test_continuity": [
+      {
+        "test_id": "X1",
+        "name": "Normal operation",
+        "static": 99.44,
+        "dynamic": 95.89,
+        "slicex_ai": 99.44
+      },
+      {
+        "test_id": "X2",
+        "name": "Ambulance into congested cell",
+        "static": 0.0,
+        "dynamic": 60.98,
+        "slicex_ai": 72.84
+      },
+      {
+        "test_id": "X3",
+        "name": "Surge waves",
+        "static": 66.75,
+        "dynamic": 79.74,
+        "slicex_ai": 99.04
+      },
+      {
+        "test_id": "X4",
+        "name": "Single gNB failure",
+        "static": 82.84,
+        "dynamic": 77.25,
+        "slicex_ai": 100.0
+      },
+      {
+        "test_id": "X5",
+        "name": "Moving ambulance handover",
+        "static": 0.0,
+        "dynamic": 62.46,
+        "slicex_ai": 75.7
+      },
+      {
+        "test_id": "X6",
+        "name": "Combined crisis + failover",
+        "static": 5.44,
+        "dynamic": 12.98,
+        "slicex_ai": 82.63
+      },
+      {
+        "test_id": "X7",
+        "name": "Stadium 4K surge",
+        "static": 99.48,
+        "dynamic": 96.15,
+        "slicex_ai": 96.77
+      },
+      {
+        "test_id": "X8",
+        "name": "10,000-device IoT storm",
+        "static": 99.48,
+        "dynamic": 96.15,
+        "slicex_ai": 99.17
+      },
+      {
+        "test_id": "X9",
+        "name": "Cascade 2-gNB outage",
+        "static": 0.0,
+        "dynamic": 14.56,
+        "slicex_ai": 14.33
+      },
+      {
+        "test_id": "X10",
+        "name": "Noisy-neighbour interference",
+        "static": 0.0,
+        "dynamic": 1.27,
+        "slicex_ai": 56.76
+      }
+    ]
+  },
+  "provenance": {
+    "engine_version": "2.0.0",
+    "schema_version": "2.0.0",
+    "git_commit": "uncommitted",
+    "working_tree_clean": false,
+    "timestamp_utc": "2026-12-13T06:22:23.089432+00:00",
+    "python_version": "3.12.10",
+    "library_versions": {
+      "simpy": "4.1.1",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "pydantic": "2.14.4"
+    },
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "seed_count": 5,
+    "config_hash": "8863abd4f094fe34cede9e0fa67840af6ccbed89cf3ab3d6b2f7dbfb918136db",
+    "warmup_ticks": 4,
+    "tick_duration_s": 0.5,
+    "physics_constants": {
+      "nominal_tower_capacity_mbps": 100.0,
+      "packet_size_bytes": 1500,
+      "cell_tick_duration_s": 0.5,
+      "subframes_per_tick": 25,
+      "subframe_duration_ms": 20.0,
+      "micro_slots_per_subframe": 4,
+      "burst_shape_peak_factor": 1.15,
+      "noisy_neighbour_usable_factor": 0.86,
+      "isolation_leak_threshold_mbps": 4.0,
+      "isolation_leak_rate_mbit_per_mbps": 0.012,
+      "isolation_leak_cap_mbit_per_tick": 0.85,
+      "ambulance_pre_reserve_mbps": 36.0,
+      "handover_break_with_prereserve_ms": 2.0,
+      "handover_break_without_prereserve_ms": 18.0,
+      "urllc_sla_max_delay_ms": 10.0,
+      "urllc_sla_max_loss_rate": 0.005,
+      "city_ar1_rho": 0.7,
+      "city_ar1_noise_std": 0.09,
+      "city_ar1_clip_low": 0.65,
+      "city_ar1_clip_high": 1.65,
+      "embb_steering_cost_factor": 1.25,
+      "embb_steering_start_tick": 3,
+      "embb_steering_max_fraction": 0.45
+    },
+    "lp_config": {
+      "w_urllc": 100.0,
+      "w_embb": 10.0,
+      "w_mmtc": 4.0,
+      "lambda_surplus": 0.5,
+      "lambda_churn": 0.25,
+      "urllc_p90_surge_threshold_mbps": 19.0,
+      "backlog_drain_factor": 1.15,
+      "dynamic_urllc_headroom": 1.05,
+      "dynamic_embb_weight": 1.8,
+      "dynamic_mmtc_weight": 1.0
+    },
+    "ablation_flags": {
+      "no_forecast": false,
+      "median_only_forecast": false,
+      "no_safety_controller": false,
+      "no_route_prereservation": false,
+      "equal_slice_weights": false,
+      "no_embb_steering": false,
+      "rule_based_forecast": false
+    },
+    "model_versions": {
+      "city_event_classifier": "v20261129_141318",
+      "city_quantile_forecaster": "v20261129_141318",
+      "cell_quantile_forecaster": "v20261129_141318"
+    }
+  }
+}

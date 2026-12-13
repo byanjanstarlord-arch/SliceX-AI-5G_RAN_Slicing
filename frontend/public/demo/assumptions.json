@@ -1,0 +1,12 @@
+{
+  "offline_label": "OFFLINE COPY \u2014 SAVED SIMULATION OUTPUT",
+  "trl": 4,
+  "boundaries": [
+    "Software discrete-event simulation (SimPy 20 ms subframe FIFO queues, 1,500 B packets); not a 3GPP PHY/MAC/HARQ radio stack.",
+    "Bhubaneswar 6-zone, 10-gNB map (1000 x 800 m) is schematic and NOT TO SCALE; zone populations and traffic are synthetic.",
+    "eMBB city formula uses explicit /1000 aggregation scale to keep simulated cell pressure proportional.",
+    "Propagation baselines (URLLC 1.2 ms, eMBB 10 ms, mMTC 20 ms) and handover breaks (2 ms vs 18 ms) are model assumptions.",
+    "Noisy-neighbour 86% capacity factor and 0.012 Mbit/Mbps isolation leak (cap 0.85 Mbit/tick) apply identically to all allocators.",
+    "O-RAN Near-RT RIC xApp / Non-RT RIC rApp mapping is proposed architecture only, not a connected live RIC."
+  ]
+}

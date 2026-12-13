@@ -1,0 +1,25 @@
+services:
+  slicex:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - HOST=0.0.0.0
+      - LOG_LEVEL=INFO
+      - SLICEX_DB_PATH=/app/data/slicex.db
+      - SLICEX_MODELS_DIR=/app/models
+      - SLICEX_EXPERIMENTS_DIR=/app/experiments
+      - SLICEX_REPORTS_DIR=/app/reports
+    volumes:
+      - slicex_data:/app/data
+      - slicex_experiments:/app/experiments
+      - slicex_reports:/app/reports
+    restart: unless-stopped
+
+volumes:
+  slicex_data:
+  slicex_experiments:
+  slicex_reports:
